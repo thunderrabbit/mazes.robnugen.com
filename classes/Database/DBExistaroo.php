@@ -7,6 +7,7 @@ class DBExistaroo {
     private $automaticSchemaPrefixes = [
         "00",
         "01",
+        "02",
     ];
 
     /**
