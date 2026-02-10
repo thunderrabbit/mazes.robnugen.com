@@ -127,10 +127,15 @@ class MazeImporter {
             // This implies the DB should store the relative path, and the template/config handles the domain.
 
             // Construct filename relative to maze root
+            // Clean filename
             $filename = "{$slug}.{$ext}";
-            $relativeDir = "$year";
-            $relativePath = "$relativeDir/$filename";
 
+            // Map renamed files
+            if ($slug === '%e4%b8%83%e5%a4%95-2015') {
+                $filename = 'tanabata.png';
+            }
+
+            $relativePath = $filename;
             $imagePath = $this->quote($relativePath);
         }
 
