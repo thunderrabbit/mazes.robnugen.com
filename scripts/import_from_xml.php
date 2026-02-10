@@ -18,9 +18,21 @@ class MazeImporter {
         $posts = [];
         $attachments = [];
 
-        // 1. Extract all items
-        preg_match_all('#<item>(.*?)</item>#s', $this->xmlContent, $matches);
-        $items = $matches[1];
+        // 1. Extract all items using explode (faster/safer than regex on large files)
+        // XML export has items wrapped in <item>...</item>
+        // We can just split by <item>
+        $parts = explode('<item>', $this->xmlContent);
+        // The first part is the header, remove it
+        array_shift($parts);
+
+        $items = [];
+        foreach ($parts as $part) {
+            // content is up to </item>
+            $pos = strpos($part, '</item>');
+            if ($pos !== false) {
+                $items[] = substr($part, 0, $pos);
+            }
+        }
 
         // 2. Separate posts and attachments
         foreach ($items as $itemContent) {
