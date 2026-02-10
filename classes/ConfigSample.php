@@ -11,4 +11,6 @@ class Config {
     public $dbUser = "";
     public $dbPass = "";
     public $dbName = "";
+
+    public $maze_url_root = 'https://b.robnugen.com/art/mazes/';
 }
