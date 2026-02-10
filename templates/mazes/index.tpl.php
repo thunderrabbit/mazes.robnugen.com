@@ -1,11 +1,6 @@
 <?php
 // templates/mazes/index.tpl.php
-
-$mazes = $this->get('mazes');
-$page = $this->get('page');
-$totalPages = $this->get('total_pages');
-$mazeUrlRoot = $this->get('maze_url_root'); // e.g. https://b.robnugen.com/art/mazes/
-
+// Variables available: $mazes, $page, $total_pages, $maze_url_root
 ?>
 
 <div class="mazes-list">
@@ -19,7 +14,7 @@ $mazeUrlRoot = $this->get('maze_url_root'); // e.g. https://b.robnugen.com/art/m
                 <article class="maze-item">
                     <a href="/<?php echo htmlspecialchars($maze['maze_year']); ?>/<?php echo htmlspecialchars($maze['slug']); ?>/">
                         <?php if ($maze['image_path']): ?>
-                            <img src="<?php echo htmlspecialchars($mazeUrlRoot . $maze['maze_year'] . '/' . $maze['image_path']); ?>"
+                            <img src="<?php echo htmlspecialchars($maze_url_root . $maze['maze_year'] . '/' . $maze['image_path']); ?>"
                                  alt="<?php echo htmlspecialchars($maze['title']); ?>"
                                  style="max-width: 200px; height: auto;">
                         <?php else: ?>
@@ -32,15 +27,15 @@ $mazeUrlRoot = $this->get('maze_url_root'); // e.g. https://b.robnugen.com/art/m
             <?php endforeach; ?>
         </div>
 
-        <?php if ($totalPages > 1): ?>
+        <?php if ($total_pages > 1): ?>
             <div class="pagination">
                 <?php if ($page > 1): ?>
                     <a href="/?page=<?php echo $page - 1; ?>">&laquo; Previous</a>
                 <?php endif; ?>
 
-                <span>Page <?php echo $page; ?> of <?php echo $totalPages; ?></span>
+                <span>Page <?php echo $page; ?> of <?php echo $total_pages; ?></span>
 
-                <?php if ($page < $totalPages): ?>
+                <?php if ($page < $total_pages): ?>
                     <a href="/?page=<?php echo $page + 1; ?>">Next &raquo;</a>
                 <?php endif; ?>
             </div>

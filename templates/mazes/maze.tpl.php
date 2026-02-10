@@ -1,8 +1,6 @@
 <?php
 // templates/mazes/maze.tpl.php
-
-$maze = $this->get('maze');
-$mazeUrlRoot = $this->get('maze_url_root'); // e.g. https://b.robnugen.com/art/mazes/
+// Variables available: $maze, $maze_url_root
 ?>
 
 <div class="maze-single">
@@ -10,7 +8,7 @@ $mazeUrlRoot = $this->get('maze_url_root'); // e.g. https://b.robnugen.com/art/m
 
     <div class="maze-image">
         <?php if ($maze['image_path']): ?>
-            <img src="<?php echo htmlspecialchars($mazeUrlRoot . $maze['maze_year'] . '/' . $maze['image_path']); ?>"
+            <img src="<?php echo htmlspecialchars($maze_url_root . $maze['maze_year'] . '/' . $maze['image_path']); ?>"
                  alt="<?php echo htmlspecialchars($maze['title']); ?>"
                  style="max-width: 100%; height: auto;">
         <?php else: ?>
