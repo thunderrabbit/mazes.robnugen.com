@@ -12,7 +12,7 @@ if($debugLevel > 0) {
 
 if($is_logged_in->isLoggedIn()){
     // Logged in - show maze content
-    $mazes = new Mazes($db);
+    $mazes = new Mazes($mla_database);
 
     // Simple Routing
     $requestUri = $_SERVER['REQUEST_URI'];
