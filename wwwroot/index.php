@@ -7,50 +7,9 @@ declare(strict_types=1);
 preg_match('#^(/home/[^/]+/[^/]+)#', __DIR__, $matches);
 include_once $matches[1] . '/prepend.php';
 
-/**
- * Set up by prepend.php.
- *
- * @var \Config\Settings $config
- * @var \Security\CSRFProtectaroo $csrfProtect
- * @var int $admin_count
- * @var \Auth\IsLoggedIn $is_logged_in
- */
-
-# A Config.php written before $site_title existed should still render a page.
-$site_title = $config->site_title;
-
-if ($is_logged_in->isLoggedIn()) {
-    // Logged in - show main site homepage
-    $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
-    $page->setTemplate("layout/base.tpl.php");
-    $page->set("page_title", $site_title);
-    $page->set("username", $is_logged_in->getLoggedInUsername());
-    $page->set("is_admin", $is_logged_in->isAdmin());
-    $page->set("site_version", SENTIMENTAL_VERSION);
-
-    // Get the inner content
-    $inner_page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
-    $inner_page->setTemplate("index.tpl.php");
-    $inner_page->set("site_title", $site_title);
-    $inner_page->set("username", $is_logged_in->getLoggedInUsername());
-    $inner_page->set("is_admin", $is_logged_in->isAdmin());
-    $inner_page->set("site_version", SENTIMENTAL_VERSION);
-    $page->set("page_content", $inner_page->grabTheGoods());
-
-    $page->echoToScreen();
-    exit;
-} else {
-    // Logged out - same layout and menu, with a way in
-    $inner_page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
-    $inner_page->setTemplate("welcome.tpl.php");
-    $inner_page->set("site_title", $site_title);
-
-    $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
-    $page->setTemplate("layout/base.tpl.php");
-    $page->set("page_title", $site_title);
-    $page->set("username", "");
-    $page->set("is_admin", false);
-    $page->set("page_content", $inner_page->grabTheGoods());
-    $page->echoToScreen();
-    exit;
-}
+// The top page is a static file, wwwroot/index.html, a copy of the day's maze
+// (Maze\StaticSite). The server reaches this script only before the first
+// "Rebuild mazes" has written that file. /profile/ sends a visitor who is not
+// logged in on to /login/.
+header(header: "Location: /profile/");
+exit;
