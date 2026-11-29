@@ -1,0 +1,76 @@
+/* The public maze pages (templates/layout/maze.tpl.php). The look is the
+   mockup Rob approved, docs/superpowers/specs/top_page_mockup.html. */
+:root {
+  --paper: #f4f1e8;
+  --ink: #1c1b19;
+  --faint: #6f6a5f;
+  --rule: #cfc9ba;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.5 Georgia, "Times New Roman", serif;
+}
+.page { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
+header.site {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.1rem 0 .8rem;
+  border-bottom: 1px solid var(--rule);
+}
+header.site .name { font-size: 1.15rem; font-weight: bold; color: var(--ink); text-decoration: none; }
+header.site nav a { color: var(--faint); font-size: .95rem; }
+.maze-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin: 1.6rem 0 .6rem;
+}
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; text-wrap: balance; }
+time { color: var(--faint); font-size: .95rem; white-space: nowrap; }
+.text p, .text blockquote { margin: .6rem 0; max-width: 38rem; }
+.text blockquote { padding-left: 1rem; border-left: 3px solid var(--rule); }
+.text a { color: var(--ink); }
+figure { margin: 1.4rem 0; text-align: center; }
+figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--rule);
+}
+figcaption { margin-top: .5rem; color: var(--faint); font-style: italic; font-size: .95rem; }
+details { margin: 1.4rem 0; }
+summary { cursor: pointer; color: var(--faint); }
+nav.ring {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: .9rem;
+  border-top: 1px solid var(--rule);
+}
+nav.ring a { color: var(--ink); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* On paper a maze is the maze alone, to solve with a pencil: one image to a
+   page. A closed <details> (a solution) prints nothing. */
+@media print {
+  @page { margin: 10mm; }
+  body { background: #fff; }
+  header.site, .maze-head, .text p, .text blockquote, figcaption, nav.ring, details > summary { display: none; }
+  .page { max-width: none; padding: 0; }
+  figure.maze { margin: 0; break-inside: avoid; break-after: page; }
+  figure.maze:last-of-type { break-after: auto; }
+  figure a { display: block; }
+  figure img { max-width: 100%; max-height: 270mm; border: 0; }
+}
