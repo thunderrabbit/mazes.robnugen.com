@@ -45,10 +45,10 @@ final class Queue
     }
 
     /**
-     * Today's maze, picking and stamping one if this UTC day has none.
-     * Null when there are no mazes.
+     * The maze already featured on this UTC day, or null. It only looks:
+     * a page that shows today's maze on a GET asks this, not today().
      */
-    public function today(): ?Maze
+    public function featuredToday(): ?Maze
     {
         $day_start = $this->now->setTime(0, 0);
         $featured_today = $this->mazes(
@@ -60,8 +60,18 @@ final class Queue
                 ':next_day_start' => $day_start->modify('+1 day')->format(self::TIME_FORMAT),
             ],
         );
-        if ($featured_today !== []) {
-            return $featured_today[0];
+        return $featured_today[0] ?? null;
+    }
+
+    /**
+     * Today's maze, picking and stamping one if this UTC day has none.
+     * Null when there are no mazes.
+     */
+    public function today(): ?Maze
+    {
+        $featured_today = $this->featuredToday();
+        if ($featured_today !== null) {
+            return $featured_today;
         }
 
         $due = $this->mazes(

@@ -194,6 +194,20 @@ class MazeQueueTest extends Unit
         $this->assertSame('2011-03-29 09:12:15', $this->stampOf('a'));
     }
 
+    public function testFeaturedTodayOnlyLooks(): void
+    {
+        $before = MazeTables::rows($this->pdo);
+
+        $this->assertNull($this->at('2026-12-01 00:10:00')->featuredToday());
+        $this->assertSame($before, MazeTables::rows($this->pdo));
+
+        $this->assertSame('a', $this->todayAt('2026-12-01 00:10:00'));
+        $featured = $this->at('2026-12-01 20:00:00')->featuredToday();
+        $this->assertNotNull($featured);
+        $this->assertSame('a', $featured->slug);
+        $this->assertNull($this->at('2026-12-02 00:00:00')->featuredToday());
+    }
+
     public function testNoMazesGivesNull(): void
     {
         $this->pdo->exec('DELETE FROM mazes');
