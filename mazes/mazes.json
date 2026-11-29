@@ -1,0 +1,1218 @@
+[
+  {
+    "year": 2011,
+    "slug": "hello-world",
+    "title": "Hello world!",
+    "created": "2011-03-29 09:12:15",
+    "last_featured": "2011-03-29 09:12:15",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2010/2010_feb_7_simple_labyrinth.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2010/2010_feb_7_simple_labyrinth_1000.jpg\" width=\"677\" height=\"800\" alt=\"Simple Labyrinth\"></a><figcaption>show the ball how to get out!</figcaption></figure>\n<p>Come back for new mazes regularly!</p>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "arrow-to-arrow-impossible",
+    "title": "Arrow to Arrow (impossible)",
+    "created": "2011-04-01 01:33:21",
+    "last_featured": "2011-04-01 01:33:21",
+    "body_html": "<p>Perfect for April Fools’ Day, this maze turns out to not be a maze!  If it were, one would try to get from one arrow to the other, staying within the white paths…</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_1_impossible_arrow_to_arrow.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_1_impossible_arrow_to_arrow_1000.jpeg\" width=\"738\" height=\"999\" alt=\"Arrow to Arrow (impossible)\"></a></figure>\n<p>Can you explain why it’s not possible? Leave a comment!</p>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "spiral-to-spiral",
+    "title": "Spiral to Spiral",
+    "created": "2011-04-05 01:01:54",
+    "last_featured": "2011-04-05 01:01:54",
+    "body_html": "<p>Find a path from the spiral in the top left to the spiral in the lower right.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_5_spiral_to_spiral.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_5_spiral_to_spiral_1000.jpeg\" width=\"907\" height=\"999\" alt=\"get from one spiral to the other\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "sunlit-maze",
+    "title": "Sunlit maze",
+    "created": "2011-04-08 20:50:42",
+    "last_featured": "2011-04-08 20:50:42",
+    "body_html": "<p>This maze was named after the lighting I used when drawing it, out on the balcony here in Chigasaki.</p>\n<p>I’m publishing it on a non-Tuesday because it was already published online, available at this permalink: <a href=\"http://art.robnugen.com/sm11\">http://art.robnugen.com/sm11</a></p>\n<p>Fred decided he solved it by navigating between the two adjacent dots, but I think one might be more satisfied by going from the solo dot to the pair of dots.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_8_sunlit_maze.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_8_sunlit_maze_1000.jpeg\" width=\"730\" height=\"999\" alt=\"Sunlit maze\"></a><figcaption>get from the lone dot to two adjacent dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "haystack",
+    "title": "Haystack",
+    "created": "2011-04-12 01:01:23",
+    "last_featured": "2011-04-12 01:01:23",
+    "body_html": "<p>We were trying to think of good names for this. Soness suggested along the lines of “angles” and I joked that we could call it “angels” in an apparent misspelling, like “from all angels.”</p>\n<p>For this maze, go from one black triangle to the other, using the black lines as paths.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_12_haystack.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_12_haystack_1000.jpeg\" width=\"735\" height=\"999\" alt=\"triangle to triangle, using the black lines as paths\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "4x4-mullinax",
+    "title": "4×4 Mullinax",
+    "created": "2011-04-16 01:02:26",
+    "last_featured": "2011-04-16 01:02:26",
+    "body_html": "<p>I offered to make a maze for my friend Greg Mullinax after I accidentally overlooked an email he had sent. I asked how difficult he’d like it to be.</p>\n<blockquote>\n<strong>Clearly it needs to be extremely accurate so that my gps works<br>\nand so devilishly difficult that i need a gps.</strong>\n</blockquote>\n<p>I hope this fits the requirements. There are dots in opposite corners; try to get from one to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_16_mullinax_with_2_dots.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_16_mullinax_with_2_dots_1000.jpg\" width=\"764\" height=\"998\" alt=\"4×4 Mullinax\"></a><figcaption>go from dot in one corner to dot in opposite corner</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "aligned-square-curves",
+    "title": "aligned square curves",
+    "created": "2011-04-19 01:25:16",
+    "last_featured": "2011-04-19 01:25:16",
+    "body_html": "<p>This piece started with a bunch of right angles drawn on the page, all in one of four different orientations, hence the word “aligned” in the title. I then drew lots of curves to connect the right angles until they were all used up and a maze had appeared!</p>\n<p>Try to get from one dark ball to the other. There are two distinct paths that I’ve found.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_19_aligned_square_curves.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_19_aligned_square_curves_1000.jpeg\" width=\"721\" height=\"999\" alt=\"aligned square curves\"></a><figcaption>Try to get from one ball to the other, then back by a different route</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "vertical-paths",
+    "title": "vertical paths",
+    "created": "2011-04-23 01:27:33",
+    "last_featured": "2011-04-23 01:27:33",
+    "body_html": "<p>I used gimp again for this maze, wanting to use slight variations of repeated patterns to make a complex-looking maze actually be a bit complex.</p>\n<p>S and G stand for Start and Goal, or Go and Stop, as you prefer. The circles are just cosmetic.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_23_vertical_paths.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_23_vertical_paths_1000.jpg\" width=\"1000\" height=\"1000\" alt=\"vertical paths\"></a><figcaption>from Start to Goal, or from Go to Stop</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "for-karen",
+    "title": "for Karen",
+    "created": "2011-04-26 01:28:39",
+    "last_featured": "2011-04-26 01:28:39",
+    "body_html": "<p>This is a maze for Karen!</p>\n<p>To solve this maze, we recall ROY G BIV, the abbreviations for the color names (in English) of a rainbow.</p>\n<p>Start with the red line on the left hand side, and trace it to a connected orange line. Follow this to a connected yellow line, then green, blue, indigo and violet, as in the key in the bottom left of the maze. Following the pattern twice, I can reach the violet line on the right hand side of the maze. Can you?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_apr_26_for_karen.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_apr_26_for_karen_1000.jpg\" width=\"892\" height=\"999\" alt=\"for Karen\"></a><figcaption>follow colors of ROY G BIV</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "brick-mortar",
+    "title": "brick mortar",
+    "created": "2011-05-01 00:30:37",
+    "last_featured": "2011-05-01 00:30:37",
+    "body_html": "<p>The center of this maze started as an experiment in a new way to draw a maze. It seems to have worked out nicely!</p>\n<p>Go from arrow to arrow to arrow, repeating as desired.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_1_brick_mortar.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_1_brick_mortar_1000.png\" width=\"724\" height=\"999\" alt=\"brick mortar\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "duplic8-spirals",
+    "title": "duplic8 spirals",
+    "created": "2011-05-03 01:17:38",
+    "last_featured": "2011-05-03 01:17:38",
+    "body_html": "<p>After a chat with my friend Patrick, I decided to use <a href=\"http://www.gimp.org/\">gimp</a> to make a maze. I didn’t really know what to expect, but I hoped it would allow me to easily make something that looked like a drawing done with CAD. I don’t think it did that, but it pretty handily duplicated a complicated pattern into a 2 x 2 quadruple pattern which I tweaked to make a relatively difficult maze.</p>\n<p>Go from one dot to two dots, or the other way around, as you see fit.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_3_duplic8_spirals.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_3_duplic8_spirals_1000.jpeg\" width=\"942\" height=\"999\" alt=\"duplic8 spirals\"></a><figcaption>from dots to dot or dot to dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "first-cube",
+    "title": "first cube",
+    "created": "2011-05-05 19:52:34",
+    "last_featured": "2011-05-05 19:52:34",
+    "body_html": "<p>This is my first attempt at a 3D maze-like thing. It can’t be solved in 2D as below, but you can print it out, cut along the outer blue lines, and with a little thoughtful folding and glue, you can have a 3D path wrapped around a paper cube!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_5_first_cube.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_5_first_cube_1000.jpg\" width=\"706\" height=\"998\" alt=\"first cube\"></a><figcaption>cut along outer blue lines, fold and glue into a cube!</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "over-under-over-easy",
+    "title": "over under over easy",
+    "created": "2011-05-10 01:10:01",
+    "last_featured": "2011-05-10 01:10:01",
+    "body_html": "<p>The upper portion of this maze was drawn by hand; try to get from one big bulb to the other. Paths cross over and under one another.</p>\n<p>The lower portion of this maze is much easier to solve, and was much easier to draw. Most of it I did with <a href=\"http://www.gimp.org/\">gimp</a>, as I toyed around with selections and bucket fill. Find a path from one big circle to the other. Paths go under the upper maze.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_10_over_under_over_easy.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_10_over_under_over_easy_1000.jpeg\" width=\"729\" height=\"999\" alt=\"from large bulb or large circle to the other\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "eight-triangles-two-dots",
+    "title": "eight triangles, two dots",
+    "created": "2011-05-14 00:08:12",
+    "last_featured": "2011-05-14 00:08:12",
+    "body_html": "<p>How few triangles can you cross when traveling from dot to dot?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_14_eight_triangles_two_dots.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_14_eight_triangles_two_dots_1000.jpg\" width=\"1000\" height=\"725\" alt=\"eight triangles, two dots\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "dotty",
+    "title": "dotty",
+    "created": "2011-05-17 01:07:52",
+    "last_featured": "2011-05-17 01:07:52",
+    "body_html": "<p>This maze is for Lin. 🙂</p>\n<p>Start and end at the arrows near the bottom middle, using the flower at the top to change between black and white paths.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_17_dotty.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_17_dotty_1000.png\" width=\"1000\" height=\"1000\" alt=\"dotty\"></a><figcaption>from arrow to arrow, using the flower to transition</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "eight-triangles-one-dot",
+    "title": "eight triangles, one dot",
+    "created": "2011-05-20 00:20:21",
+    "last_featured": "2011-05-20 00:20:21",
+    "body_html": "<p>How many triangles can you visit without visiting any triangle twice?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_20_eight_triangles_one_dot.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_20_eight_triangles_one_dot_1000.jpg\" width=\"1000\" height=\"725\" alt=\"eight triangles, one dot\"></a><figcaption>no dead ends; explore as you like!</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "roygbiv-hex-jumper",
+    "title": "roygbiv hex jumper",
+    "created": "2011-05-24 00:07:06",
+    "last_featured": "2011-05-24 00:07:06",
+    "body_html": "<p>I just enjoy looking at this pattern.  Nevermind that it’s a maze!</p>\n<p>Inspired by <a href=\"http://www.clickmazes.com/index.htm\">Andrea Gilbert</a>, this maze is like her <a href=\"http://www.clickmazes.com/step123/ixstep.htm\">Step-Over Sequence Mazes</a>.</p>\n<p>To solve it, the pawn can jump over colored bars, landing in adjacent hexagons with each jump.  The catch is that the pawn must jump over colored bars in the sequence indicated by the key in the bottom.</p>\n<p>Welcome back, Roy G Biv!   Red Orange Yellow Green Blue Indigo Violet…  finishing a few repetitions, you can jump across violet and out of the maze onto the ball in the lower right.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_24_roygbiv_hex_jumper.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_24_roygbiv_hex_jumper_1000.jpeg\" width=\"822\" height=\"999\" alt=\"roygbiv hex jumper\"></a><figcaption>help the pawn reach the dot by jumping over colored lines in sequence</figcaption></figure>\n<p>After scanning this maze, I decided the red and orange bars looked too similar, so I used gimp to fill in the red bars with a brighter red color.</p>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "hexed-spirals",
+    "title": "hexed spirals",
+    "created": "2011-05-27 00:37:30",
+    "last_featured": "2011-05-27 00:37:30",
+    "body_html": "<p>Though an extension of the hexagon theme, this is a normal maze. Get from one ball to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_27_hexed_spirals.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_27_hexed_spirals_1000.jpg\" width=\"714\" height=\"999\" alt=\"hexed spirals\"></a><figcaption>follow white paths from one ball to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "windy-day",
+    "title": "windy day",
+    "created": "2011-05-31 01:04:57",
+    "last_featured": "2011-05-31 01:04:57",
+    "body_html": "<p>Navigate from the big dot near the center to the three circled dots on the right.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_may_31_windy_day.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_may_31_windy_day_1000.jpg\" width=\"753\" height=\"998\" alt='is that pronounced \"windy\" or \"windy\"??'></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "simple-circuits",
+    "title": "simple circuits",
+    "created": "2011-06-04 00:07:57",
+    "last_featured": "2011-06-04 00:07:57",
+    "body_html": "<p>Help the ball in the lower right corner explore this circuit board until you get the message.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_4_simple_circuits.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_4_simple_circuits_1000.jpg\" width=\"1000\" height=\"855\" alt=\"simple circuits\"></a><figcaption>explore the circuits</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "several-shelves",
+    "title": "several shelves",
+    "created": "2011-06-07 00:04:01",
+    "last_featured": "2011-06-07 00:04:01",
+    "body_html": "<p>Without leaving the safety of the shelves, get from one arrow to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_7_suspended_shelves.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_7_suspended_shelves_1000.jpg\" width=\"1000\" height=\"713\" alt=\"several shelves\"></a><figcaption>from one arrow to the other, without falling off the shelves</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "diamond-to-circle",
+    "title": "diamond to circle",
+    "created": "2011-06-10 00:17:00",
+    "last_featured": "2011-06-10 00:17:00",
+    "body_html": "<p>This maze tries to mix two types of paths: normal paths, and what I call “noodles,” or paths that cross over and under other paths.</p>\n<p>Paths become noodle paths when they are surrounded by thick black areas.</p>\n<p>Try to get from the circle to the diamond, or the other way.  There are several viable paths; can you find the shortest?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_10_diamond_to_circle.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_10_diamond_to_circle_1000.jpg\" width=\"1000\" height=\"840\" alt=\"diamond to circle\"></a><figcaption>go from diamond to circle.  paths become noodles when over dark areas</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "heart-to-heart",
+    "title": "heart to heart",
+    "created": "2011-06-14 00:08:44",
+    "last_featured": "2011-06-14 00:08:44",
+    "body_html": "<p>Another of the mixed path variety, this maze may be a bit more difficult than the previous one. Go from one heart to the other. Paths cross under other paths when surrounded by dark areas.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_14_heart_to_heart.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_14_heart_to_heart_1000.jpg\" width=\"705\" height=\"999\" alt=\"heart to heart\"></a><figcaption>go from heart to heart, crossing under paths when in darkened zones</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "aligned-aisles",
+    "title": "aligned aisles",
+    "created": "2011-06-17 00:05:32",
+    "last_featured": "2011-06-17 00:05:32",
+    "body_html": "<p>Help the blue disc get out of the maze via the exit to the right.</p>\n<p>Simple at first, this maze becomes a bit dizzying after a bit!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_17_concentric_aisles.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_17_concentric_aisles_1000.jpg\" width=\"750\" height=\"1000\" alt=\"aligned aisles\"></a><figcaption>technically easy, but slightly dizzying: get the blue disc out</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "purple-curves",
+    "title": "purple curves",
+    "created": "2011-06-20 06:20:33",
+    "last_featured": "2011-06-20 06:20:33",
+    "body_html": "<p>For my mom, for her birthday.</p>\n<p>I don’t know if it really counts as a maze, but it’s hand drawn with love (and post-processed with Gimp).</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_20_purple_curves.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_20_purple_curves_1000.jpeg\" width=\"757\" height=\"999\" alt=\"purple curves\"></a><figcaption>for Ma, with love</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "fred",
+    "title": "fred",
+    "created": "2011-06-21 00:00:45",
+    "last_featured": "2011-06-21 00:00:45",
+    "body_html": "<p>This maze is for my brother Fred.</p>\n<p>“Piled Higher and Deeper” logo by Jorge Cham<br>\n<a href=\"http://www.phdcomics.com\">www.phdcomics.com</a></p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_21_for_fred.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_21_for_fred_1000.png\" width=\"1000\" height=\"1000\" alt=\"fred\"></a><figcaption>help the student achieve a PhD!</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "animaze",
+    "title": "animaze",
+    "created": "2011-06-25 00:05:23",
+    "last_featured": "2011-06-25 00:05:23",
+    "body_html": "<p>Fred requested a maze that has multiple layers.</p>\n<p>For this maze, start in the top left or bottom right, where the 1/4 visible discs are located. Wait until paths open up between the circles and make your way to the other disc.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_25_first_small_ani.gif\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_25_first_small_ani_1000.gif\" width=\"700\" height=\"700\" alt=\"animaze\"></a><figcaption>patiently enjoy paths that connect the circles in the corners</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "several-noodles",
+    "title": "several noodles",
+    "created": "2011-06-28 00:04:29",
+    "last_featured": "2011-06-28 00:04:29",
+    "body_html": "<p>My friend <a href=\"http://www.michaeljohngrist.com/\">Michael John Grist</a> suggested a maze with teleportation sites. That sounded pretty fun to me, so here is my first version. Start at either of the large black dots and make your way to the other. The paths cross under and over each other. colored circles are teleportation stations. Jump to any other same-colored circle.</p>\n<p>The maze is pretty easy that way, so I arranged it so we can use all the teleportation stations exactly once (either coming or going) and still solve the maze.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jun_28_several_noodles.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jun_28_several_noodles_1000.jpeg\" width=\"726\" height=\"998\" alt=\"several noodles\"></a><figcaption>use each teleportation station exactly once to get from one black dot to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "straight-noodles",
+    "title": "straight noodles",
+    "created": "2011-07-02 00:27:44",
+    "last_featured": "2011-07-02 00:27:44",
+    "body_html": "<p>From arrow to arrow to arrow.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_2_straight_noodles.gif\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_2_straight_noodles_1000.gif\" width=\"1000\" height=\"1200\" alt=\"straight noodles\"></a><figcaption>from arrow to arrow to arrow to arrow</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "branded-noodles",
+    "title": "branded noodles",
+    "created": "2011-07-05 00:09:27",
+    "last_featured": "2011-07-05 00:09:27",
+    "body_html": "<p>This maze features perhaps three distinct puzzles, each of which start at a black disc and end at the other.</p>\n<p>Easy: use teleportation stations (jump to any other identical symbol) using only black noodles.</p>\n<p>Not as easy: use red or blue noodles as well, but not both.</p>\n<p>Harder: use teleportation stations in all three colors of noodles.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_5_symboled_noodles.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_5_symboled_noodles_1000.png\" width=\"726\" height=\"998\" alt=\"branded noodles\"></a><figcaption>use teleportation stations to get from one black disc to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "seven-spirals",
+    "title": "seven spirals",
+    "created": "2011-07-07 00:07:19",
+    "last_featured": "2011-07-07 00:07:19",
+    "body_html": "<p>For July 7th, this maze features seven spirals.  Help the ball visit all seven spirals on its way out of the maze.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_7_seven_spirals.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_7_seven_spirals_1000.jpg\" width=\"769\" height=\"999\" alt=\"seven spirals\"></a><figcaption>help the ball reach the outside after visiting all seven spirals</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "easy-to-be",
+    "title": "easy to be",
+    "created": "2011-07-12 01:01:04",
+    "last_featured": "2011-07-12 01:01:04",
+    "body_html": "<p>This simple maze was made to be easy, so includes something like a B, something like roman numeral 2, and it’s easy!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_12_b_2_easy.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_12_b_2_easy_1000.jpg\" width=\"742\" height=\"999\" alt=\"easy to be\"></a><figcaption>From dot to dot; it couldn't be easier!</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "semi-parallel",
+    "title": "semi parallel",
+    "created": "2011-07-19 07:27:11",
+    "last_featured": "2011-07-19 07:27:11",
+    "body_html": "<p>From the disk at top right to the disk near bottom center, using the black lines as paths.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_19_semi_parallel.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_19_semi_parallel_1000.png\" width=\"1000\" height=\"887\" alt=\"semi parallel\"></a><figcaption>from disk to disk, using the black lines as paths</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "quite-parallel",
+    "title": "quite parallel",
+    "created": "2011-07-26 00:05:21",
+    "last_featured": "2011-07-26 00:05:21",
+    "body_html": "<p>Follow white paths to go from one ring to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_jul_26_quite_parallel.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_jul_26_quite_parallel_1000.png\" width=\"777\" height=\"999\" alt=\"quite parallel\"></a><figcaption>travel from one ring to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "bricky",
+    "title": "bricky",
+    "created": "2011-08-02 00:05:25",
+    "last_featured": "2011-08-02 00:05:25",
+    "body_html": "<p>From disc to disc</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_aug_2_bricky.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_aug_2_bricky_1000.png\" width=\"736\" height=\"999\" alt=\"bricky\"></a><figcaption>from disc to disc</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "pointed-curves",
+    "title": "pointed curves",
+    "created": "2011-08-09 00:07:18",
+    "last_featured": "2011-08-09 00:07:18",
+    "body_html": "<p>These curvy noodles have two points in them.  But is there a point to the points?  Do they look like an animal?  An owl maybe?  Or a cat?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_aug_9_pointed_curves.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_aug_9_pointed_curves_1000.png\" width=\"777\" height=\"999\" alt=\"pointed curves\"></a><figcaption>follow the noodles from spot to spot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "arrowed-triangles",
+    "title": "arrowed triangles",
+    "created": "2011-08-16 00:05:05",
+    "last_featured": "2011-08-16 00:05:05",
+    "body_html": "<p>From arrow to arrow</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_aug_16_arrowed_triangles.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_aug_16_arrowed_triangles_1000.png\" width=\"721\" height=\"999\" alt=\"arrowed triangles\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "mortimer",
+    "title": "mortimer",
+    "created": "2011-08-23 00:02:49",
+    "last_featured": "2011-08-23 00:02:49",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_aug_23_mortimer.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_aug_23_mortimer_1000.png\" width=\"777\" height=\"999\" alt=\"mortimer\"></a><figcaption>from disk to disk</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "five-noodles",
+    "title": "five noodles",
+    "created": "2011-08-30 00:05:47",
+    "last_featured": "2011-08-30 00:05:47",
+    "body_html": "<p>Not a maze with a start and end, but with a question of how few loops need to be cut to release all of them?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_aug_30_five_noodles.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_aug_30_five_noodles_1000.jpg\" width=\"1000\" height=\"878\" alt=\"five noodles\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "twoodles",
+    "title": "twoodles",
+    "created": "2011-09-06 00:15:04",
+    "last_featured": "2011-09-06 00:15:04",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_sep_6_twoodles.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_sep_6_twoodles_1000.png\" width=\"499\" height=\"640\" alt=\"twoodles\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "impossible",
+    "title": "impossible",
+    "created": "2011-09-13 00:04:26",
+    "last_featured": "2011-09-13 00:04:26",
+    "body_html": "<p>Though very easy, this maze is impossible to solve with a common technique that is supposed to be able to solve any maze.</p>\n<p>The technique: trace along one wall until you reach the end.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_sep_13_impossible.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_sep_13_impossible_1000.png\" width=\"960\" height=\"640\" alt=\"impossible\"></a></figure>\n<p>(click on the maze for a larger version)</p>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "wiggggggle",
+    "title": "wiggggggle",
+    "created": "2011-09-20 00:50:32",
+    "last_featured": "2011-09-20 00:50:32",
+    "body_html": "<p>Travel on white paths from one colored dot to another.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_sep_20_wiggggggle.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_sep_20_wiggggggle_1000.png\" width=\"1000\" height=\"853\" alt=\"wiggggggle\"></a><figcaption>from one colored dot to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "tilated",
+    "title": "tilated",
+    "created": "2011-09-27 00:05:27",
+    "last_featured": "2011-09-27 00:05:27",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_sep_27_tilated.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_sep_27_tilated_1000.png\" width=\"1000\" height=\"1000\" alt=\"tilated\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "happiness",
+    "title": "happiness",
+    "created": "2011-10-05 00:41:29",
+    "last_featured": "2011-10-05 00:41:29",
+    "body_html": "<p>I’ve been quite busy at work recently, very unbalanced in my “work-life balance.”</p>\n<p>Soness sent me this image recently, thinking of my mazes, and sending quite a clear message at the same time.</p>\n<p>It doesn’t *exactly* solve the work-life balance equation, but it’s something like a maze and I use it as my acknowledgment that I did *not* create a maze to post today, Tuesday, now Wednesday in my timezone.</p>\n<p>Work should be far less insane starting now, and for the foreseeable future, I plan to publish my own mazes every Tuesday, at least!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_oct_5_happiness.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_oct_5_happiness_1000.jpg\" width=\"496\" height=\"370\" alt=\"happiness\"></a></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "exit-clockwise",
+    "title": "exit clockwise",
+    "created": "2011-10-11 00:19:20",
+    "last_featured": "2011-10-11 00:19:20",
+    "body_html": "<p>Can you find a path from the center to the outside, traveling only in a clockwise manner?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_oct_11_clockwise.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_oct_11_clockwise_1000.png\" width=\"1000\" height=\"1000\" alt=\"exit clockwise\"></a><figcaption>from center to outside, traveling clockwise</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "focused",
+    "title": "focused",
+    "created": "2011-10-18 00:12:48",
+    "last_featured": "2011-10-18 00:12:48",
+    "body_html": "<p>Following white lines, find your way from one side to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_oct_18_focused.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_oct_18_focused_1000.png\" width=\"691\" height=\"999\" alt=\"focused\"></a><figcaption>follow white lines from one side to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "eyes",
+    "title": "eyes",
+    "created": "2011-10-25 00:05:22",
+    "last_featured": "2011-10-25 00:05:22",
+    "body_html": "<p>Following black lines, travel between discs in upper right and lower left corners.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_oct_25_eyes.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_oct_25_eyes_1000.png\" width=\"894\" height=\"999\" alt=\"eyes\"></a><figcaption>Follow black lines from lower left to upper right</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "one-of-three",
+    "title": "one of three",
+    "created": "2011-11-01 00:09:16",
+    "last_featured": "2011-11-01 00:09:16",
+    "body_html": "<p>Which one of the three squares in not accessible from the other two?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_nov_1_one_of_three.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_nov_1_one_of_three_1000.png\" width=\"599\" height=\"999\" alt=\"one of three\"></a><figcaption>From which square can the other two not be reached?</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "a-few-shapes",
+    "title": "a few shapes",
+    "created": "2011-11-08 00:05:07",
+    "last_featured": "2011-11-08 00:05:07",
+    "body_html": "<p>Follow white paths from one spot to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_nov_8_few_shapes.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_nov_8_few_shapes_1000.png\" width=\"714\" height=\"998\" alt=\"a few shapes\"></a><figcaption>dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "two-of-six",
+    "title": "two of six",
+    "created": "2011-11-15 00:15:25",
+    "last_featured": "2011-11-15 00:15:25",
+    "body_html": "<p>Go from one dot to another.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_nov_15_two_of_six.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_nov_15_two_of_six_1000.png\" width=\"739\" height=\"999\" alt=\"two of six\"></a><figcaption>go from one dot to another</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "dot-to-dots",
+    "title": "dot to dots",
+    "created": "2011-11-22 00:06:54",
+    "last_featured": "2011-11-22 00:06:54",
+    "body_html": "<p>Starting with some half heart curves, this maze developed on its own.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_nov_22_dot_to_dots.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_nov_22_dot_to_dots_1000.png\" width=\"702\" height=\"998\" alt=\"dot to dots\"></a><figcaption>get from one dot to the other two dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "spot-to-spot",
+    "title": "spot to spot",
+    "created": "2011-11-29 00:01:07",
+    "last_featured": "2011-11-29 00:01:07",
+    "body_html": "<p>Following black lines, get from one spot to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_nov_29_spot_to_spot.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_nov_29_spot_to_spot_1000.png\" width=\"838\" height=\"999\" alt=\"spot to spot\"></a><figcaption>go from one spot to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "windy",
+    "title": "windy",
+    "created": "2011-12-06 00:09:07",
+    "last_featured": "2011-12-06 00:09:07",
+    "body_html": "<p>Good for a windy day, a windy maze!  Travel from dot to dot.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_dec_6_windy.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_dec_6_windy_1000.jpg\" width=\"707\" height=\"998\" alt=\"windy\"></a><figcaption>travel between the swirls from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "blocky",
+    "title": "blocky",
+    "created": "2011-12-13 00:04:22",
+    "last_featured": "2011-12-13 00:04:22",
+    "body_html": "<p>Near the top, there are two dots.  Travel from one to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_dec_13_blocky.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_dec_13_blocky_1000.jpg\" width=\"715\" height=\"999\" alt=\"blocky\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "leafy",
+    "title": "leafy",
+    "created": "2011-12-20 00:07:22",
+    "last_featured": "2011-12-20 00:07:22",
+    "body_html": "<p>Much easier than last week, but subtly related to that maze.  Can you see how?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_dec_20_leafy.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_dec_20_leafy_1000.jpg\" width=\"710\" height=\"999\" alt=\"leafy\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2011,
+    "slug": "easiest",
+    "title": "easiest",
+    "created": "2011-12-27 00:01:38",
+    "last_featured": "2011-12-27 00:01:38",
+    "body_html": "<p>Easiest maze ever to finish out the year!!   Follow the black paths from one white square to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2011/2011_dec_27_easiest.png\"><img src=\"https://b.robnugen.com/art/mazes/2011/2011_dec_27_easiest_1000.png\" width=\"882\" height=\"999\" alt=\"easiest\"></a><figcaption>from one square to another</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "spiral-out",
+    "title": "spiral out",
+    "created": "2012-01-03 00:13:38",
+    "last_featured": "2012-01-03 00:13:38",
+    "body_html": "<p>Travel from inside the circle to the outside.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jan_3_spiral_out.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jan_3_spiral_out_1000.png\" width=\"882\" height=\"999\" alt=\"spiral out\"></a><figcaption>following white lines, get from inside the circle to the outside</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "spacey",
+    "title": "spacey",
+    "created": "2012-01-10 00:01:01",
+    "last_featured": "2012-01-10 00:01:01",
+    "body_html": "<p>Two mazes this week:  In both cases, travel from the dot in the center to the outside.  </p>\n<p>Take your time with the second one  😉</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jan_10_easy_spacey.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jan_10_easy_spacey_1000.png\" width=\"882\" height=\"999\" alt=\"spacey\"></a><figcaption>from the dot in the center to the outside</figcaption></figure>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jan_10_spacey.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jan_10_spacey_1000.png\" width=\"882\" height=\"999\" alt=\"spacey\"></a><figcaption>from the dot in the center to the outside</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "simply-squareish",
+    "title": "simply squareish",
+    "created": "2012-02-28 00:06:13",
+    "last_featured": "2012-02-28 00:06:13",
+    "body_html": "<p>A simple maze anyone can solve!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_feb_28_simply_squareish.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_feb_28_simply_squareish_1000.png\" width=\"751\" height=\"999\" alt=\"simply squareish\"></a><figcaption>in one corner and out the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "three-gills",
+    "title": "three gills",
+    "created": "2012-03-06 00:24:46",
+    "last_featured": "2012-03-06 00:24:46",
+    "body_html": "<p>The four dots in the corners are linked via white paths, some more easily navigated than others.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_mar_6_three_gills.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_mar_6_three_gills_1000.png\" width=\"720\" height=\"999\" alt=\"three gills\"></a><figcaption>From dot to dot to dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "smooth-curve-lifestyle",
+    "title": "smooth curve lifestyle",
+    "created": "2012-03-13 00:19:47",
+    "last_featured": "2012-03-13 00:19:47",
+    "body_html": "<p>From the top right spiral to the bottom right spiral, only via gentle curves.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_mar_13_smooth_curve_lifestyle.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_mar_13_smooth_curve_lifestyle_1000.png\" width=\"728\" height=\"999\" alt=\"smooth curve lifestyle\"></a><figcaption>smoothly travel from top right spiral to bottom right spiral</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "remotely-connected-dots",
+    "title": "remotely connected dots",
+    "created": "2012-03-20 00:31:26",
+    "last_featured": "2012-03-20 00:31:26",
+    "body_html": "<p>Which two of the seven dots are most remotely connected?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_mar_20_remotest_connection.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_mar_20_remotest_connection_1000.png\" width=\"730\" height=\"998\" alt=\"remotely connected dots\"></a><figcaption>which dots are most remotely connected?</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "the-cortex-vortex",
+    "title": "The Cortex Vortex",
+    "created": "2012-03-27 00:03:49",
+    "last_featured": "2012-03-27 00:03:49",
+    "body_html": "<p>Happy Day After Your Birthday, Colleen!!</p>\n<p>Travel from one bulb in the cortex to the other, and then come to Japan!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_mar_27_the_cortext_vortex.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_mar_27_the_cortext_vortex_1000.png\" width=\"707\" height=\"999\" alt=\"The Cortex Vortex\"></a><figcaption>from one bulb to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "easy-bumpy-paths",
+    "title": "easy bumpy paths",
+    "created": "2012-04-03 00:27:53",
+    "last_featured": "2012-04-03 00:27:53",
+    "body_html": "<p>Follow the paths from one circle to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_apr_3_easy_bumpy_paths.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_apr_3_easy_bumpy_paths_1000.png\" width=\"701\" height=\"999\" alt=\"easy bumpy paths\"></a><figcaption>from one circle to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "get-in-shape",
+    "title": "get in shape",
+    "created": "2012-04-10 00:05:35",
+    "last_featured": "2012-04-10 00:05:35",
+    "body_html": "<p>Though these might look like noodles, for this maze, they’re not. There are targets near the upper and lower right hand sides of the maze; follow paths between them.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_apr_10_get_in_shape.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_apr_10_get_in_shape_1000.png\" width=\"799\" height=\"999\" alt=\"get in shape\"></a><figcaption>from top right target to bottom right target</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "angular-momentum",
+    "title": "angular momentum",
+    "created": "2012-04-17 00:07:49",
+    "last_featured": "2012-04-17 00:07:49",
+    "body_html": "<p>Without crossing any lines, travel from the arrow to the dot.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_apr_17_angular_momentum.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_apr_17_angular_momentum_1000.png\" width=\"853\" height=\"999\" alt=\"angular momentum\"></a><figcaption>from the arrow in lower right to the dot in upper left</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "ten-dots",
+    "title": "ten dots",
+    "created": "2012-04-24 00:05:21",
+    "last_featured": "2012-04-24 00:05:21",
+    "body_html": "<p>Travel from any of the dotted areas to any of the others.</p>\n<p>If you’re feeling chipper, visit each of the dotted areas in sequential order.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_apr_24_one_two_three_four.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_apr_24_one_two_three_four_1000.png\" width=\"853\" height=\"999\" alt=\"ten dots\"></a><figcaption>follow paths between the dotted areas (in order)</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "ippeki",
+    "title": "ippeki",
+    "created": "2012-05-01 00:32:34",
+    "last_featured": "2012-05-01 00:32:34",
+    "body_html": "<p>Named after the lake near which we stayed when I drew it, this maze is solved by traveling from the area with one dot to the area with two dots, by way of the area with three dots.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_may_1_ippeki.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_may_1_ippeki_1000.png\" width=\"779\" height=\"999\" alt=\"ippeki\"></a><figcaption>from one dot to two dots via three dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "angular-momento",
+    "title": "Angular Momento",
+    "created": "2012-05-08 00:40:33",
+    "last_featured": "2012-05-08 00:40:33",
+    "body_html": "<p>I figured out a reasonable way to draw the optimal path solution for my mazes.</p>\n<p>(That’s a hint for how to solve this maze!)</p>\n<p>Travel from one dot to two dots, without crossing any lines.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_may_8_angular_momento.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_may_8_angular_momento_1000.png\" width=\"853\" height=\"999\" alt=\"Angular Momento\"></a><figcaption>Travel from one dot to two dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "stacked-loops",
+    "title": "stacked loops",
+    "created": "2012-05-15 00:08:49",
+    "last_featured": "2012-05-15 00:08:49",
+    "body_html": "<p>There’s only one dead end. Try to get from there to the center of the other circular shape.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_may_15_stacked_loops.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_may_15_stacked_loops_1000.jpg\" width=\"500\" height=\"800\" alt=\"stacked loops\"></a><figcaption>travel from center of one circle to the other</figcaption></figure>\n<p><a href=\"http://www.zazzle.com/tilty_stack_maze_poster-228880641225958158\">Buy a poster sized version!</a></p>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "digital-crossroads",
+    "title": "digital crossroads",
+    "created": "2012-05-22 00:04:47",
+    "last_featured": "2012-05-22 00:04:47",
+    "body_html": "<p>Follow black lines from top left to bottom right or the other way around!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_may_22_digital_crossroads.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_may_22_digital_crossroads_1000.jpg\" width=\"1000\" height=\"853\" alt=\"digital crossroads\"></a><figcaption>TL:BR</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "crystal-concept",
+    "title": "crystal concept",
+    "created": "2012-05-29 00:01:54",
+    "last_featured": "2012-05-29 00:01:54",
+    "body_html": "<p>Lines change from black to white and back again depending on the surrounding color. There are a few protrusions which may be used as start or end points. Enjoy exploration!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_may_29_crystal_concept.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_may_29_crystal_concept_1000.jpg\" width=\"700\" height=\"1000\" alt=\"crystal concept\"></a><figcaption>from one protrusion to another, or the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "how-many-triangles",
+    "title": "how many triangles?",
+    "created": "2012-06-03 13:25:20",
+    "last_featured": "2012-06-03 13:25:20",
+    "body_html": "<p>It’s not a trick question; just something to do while following lines.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_3_how_many_triangles.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_3_how_many_triangles_1000.jpg\" width=\"853\" height=\"999\" alt=\"how many triangles?\"></a></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "unnecessarily-skinny",
+    "title": "unnecessarily skinny",
+    "created": "2012-06-05 00:46:51",
+    "last_featured": "2012-06-05 00:46:51",
+    "body_html": "<p>Try to squeeze through the lines from one big dot to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_5_unecessarily_skinny.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_5_unecessarily_skinny_1000.jpg\" width=\"853\" height=\"999\" alt=\"unnecessarily skinny\"></a></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "blockity",
+    "title": "blockity",
+    "created": "2012-06-12 00:46:23",
+    "last_featured": "2012-06-12 00:46:23",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_12_blockity.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_12_blockity_1000.jpg\" width=\"600\" height=\"960\" alt=\"blockity\"></a><figcaption>from dot to dot</figcaption></figure>\n<p>Buy a poster of this maze on <a href=\"http://www.zazzle.com/blockity_maze-228885461416779583\">Zazzle.com</a>!</p>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "qr-code",
+    "title": "qr code",
+    "created": "2012-06-19 00:05:53",
+    "last_featured": "2012-06-19 00:05:53",
+    "body_html": "<p>Thanks to Travis for giving me this idea!</p>\n<p>Travel along the thin lines from one anchor square to each of the others.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_19_qrcode.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_19_qrcode_1000.jpg\" width=\"961\" height=\"999\" alt=\"qr code\"></a><figcaption>scan the maze for a path to the maze!</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "whistler",
+    "title": "whistler",
+    "created": "2012-06-21 11:21:08",
+    "last_featured": "2012-06-21 11:21:08",
+    "body_html": "<p>This isn’t a maze, but it reminded me of a whistler that my brother Fred might recognize.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_21_whistler1.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_21_whistler1_1000.jpg\" width=\"625\" height=\"1000\" alt=\"whistler\"></a></figure>\n<p>Happy Birthday, bro. Have you solved the maze I made for you last year? hahaha</p>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "unsaved",
+    "title": "unsaved",
+    "created": "2012-06-26 00:28:12",
+    "last_featured": "2012-06-26 00:28:12",
+    "body_html": "<p>I started with a blank slate and finished this maze before I realized I hadn’t saved it once.</p>\n<p>Start from a dot and go to any other dot.  Discuss if adjacent dots count.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jun_26_unsaved.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jun_26_unsaved_1000.jpg\" width=\"853\" height=\"999\" alt=\"unsaved\"></a></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "easily-two-to-one",
+    "title": "easily two to one",
+    "created": "2012-07-03 00:55:45",
+    "last_featured": "2012-07-03 00:55:45",
+    "body_html": "<p>Though a bit more challenging to go from one dot to two dots, it’s easy to go from two to one in this maze because of the way the splits are pointed.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jul_3_two_to_one_easy.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jul_3_two_to_one_easy_1000.jpg\" width=\"742\" height=\"999\" alt=\"easily two to one\"></a><figcaption>two to one says it’s easier to solve it that way</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "sneakers",
+    "title": "sneakers",
+    "created": "2012-07-10 00:21:29",
+    "last_featured": "2012-07-10 00:21:29",
+    "body_html": "<p>Travel along white paths from one dot to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jul_10_sneakers.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jul_10_sneakers_1000.jpg\" width=\"636\" height=\"1000\" alt=\"sneakers\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "trianglish",
+    "title": "trianglish",
+    "created": "2012-07-17 00:10:58",
+    "last_featured": "2012-07-17 00:10:58",
+    "body_html": "<p>Travel from dot to dot between black lines.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jul_17_trianglish.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jul_17_trianglish_1000.jpg\" width=\"853\" height=\"998\" alt=\"trianglish\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "out-dot-out",
+    "title": "out dot, out!",
+    "created": "2012-07-24 00:05:08",
+    "last_featured": "2012-07-24 00:05:08",
+    "body_html": "<p>Go in from the outside to help the dot find its way out.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jul_24_dotted.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jul_24_dotted_1000.jpg\" width=\"853\" height=\"999\" alt=\"out dot, out!\"></a><figcaption>get the dot out</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "out-of-spiral",
+    "title": "out of spiral",
+    "created": "2012-07-31 00:02:26",
+    "last_featured": "2012-07-31 00:02:26",
+    "body_html": "<p>Help the dot find its way out.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_jul_31_spiral_out.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_jul_31_spiral_out_1000.jpg\" width=\"853\" height=\"999\" alt=\"out of spiral\"></a><figcaption>out! out! spiralled dot!</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "enlined-shapes",
+    "title": "enlined shapes",
+    "created": "2012-08-07 00:12:37",
+    "last_featured": "2012-08-07 00:12:37",
+    "body_html": "<p>Follow white paths from circle to triangle or the other way around!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_aug_7_enlined_shapes.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_aug_7_enlined_shapes_1000.png\" width=\"666\" height=\"999\" alt=\"enlined shapes\"></a><figcaption>From triangle to circle or vice versa</figcaption></figure>\n<p>Available as a poster on <a href=\"http://www.zazzle.com/enlined_shapes_maze_poster-228980916563410334\">Zazzle</a>.</p>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "teleportina",
+    "title": "Teleportina",
+    "created": "2012-08-14 11:58:02",
+    "last_featured": "2012-08-14 11:58:02",
+    "body_html": "<p>For my friend Sabina, who suggested making a maze with teleportation points.</p>\n<p>Travel along white paths between the large circular shapes on the left. Arrival at an endpoint allows teleporting to any other same-colored endpoint.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_aug_14_teleportina.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_aug_14_teleportina_1000.png\" width=\"853\" height=\"999\" alt=\"Teleportina\"></a><figcaption>from one big circle to the other, using teleports as necessary</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "constellation",
+    "title": "Constellation",
+    "created": "2012-08-21 00:24:46",
+    "last_featured": "2012-08-21 00:24:46",
+    "body_html": "<p>Travel along the constellation lines from upper left to lower right, or vice versa!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_aug_21_constellation.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_aug_21_constellation_1000.png\" width=\"853\" height=\"999\" alt=\"Constellation\"></a><figcaption>follow black lines from upper left to lower right</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "concentrectangles",
+    "title": "Concentrectangles",
+    "created": "2012-08-28 00:04:24",
+    "last_featured": "2012-08-28 00:04:24",
+    "body_html": "<p>Follow black lines from the ball near the center to the ball in upper left corner.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_aug_28_concentrectangles.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_aug_28_concentrectangles_1000.png\" width=\"714\" height=\"999\" alt=\"Concentrectangles\"></a><figcaption>From upper left corner to center, following black paths</figcaption></figure>\n"
+  },
+  {
+    "year": 2012,
+    "slug": "mr-big-and-mr-small",
+    "title": "Mr Big and Mr Small",
+    "created": "2012-09-04 12:12:53",
+    "last_featured": "2012-09-04 12:12:53",
+    "body_html": "<p>Mr Big and Mr Small are friends. Mr Big lives in a cabin by the lake, raising goats. He has bears to help herd the goats and act as bodyguards. Mr Small just does whatever Mr Small likes.</p>\n<p>In this maze, follow paths straight until you reach a big or small circle. Then you can choose the next path to follow. Starting from a white-dotted dot, can you follow straight paths and alternately stopping at small and big dots?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2012/2012_sep_4_mr_big_and_mr_small.png\"><img src=\"https://b.robnugen.com/art/mazes/2012/2012_sep_4_mr_big_and_mr_small_1000.png\" width=\"853\" height=\"999\" alt=\"Mr Big and Mr Small\"></a><figcaption>from upper left to lower right, only using alternating small and large dots to turn</figcaption></figure>\n"
+  },
+  {
+    "year": 2013,
+    "slug": "thumbprinted-spiral",
+    "title": "thumbprinted spiral",
+    "created": "2013-10-08 06:05:40",
+    "last_featured": "2013-10-08 06:05:40",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2013/2013_oct_8_jw_thumbprint_with_border_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2013/2013_oct_8_jw_thumbprint_with_border_maze_1000.png\" width=\"691\" height=\"998\" alt=\"JW_thumbprint_with_border_maze\"></a></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "catmaze",
+    "title": "catmaze",
+    "created": "2014-06-03 22:44:54",
+    "last_featured": "2014-06-03 22:44:54",
+    "body_html": "<p>Curl of a cat tail at the bottom and two ears at the top?</p>\n<p>Try to get from one ear to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jun_3_catmaze_one.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jun_3_catmaze_one_1000.png\" width=\"706\" height=\"998\" alt=\"from ear to ear\"></a><figcaption>from ear to ear</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "feb-2014-maze",
+    "title": "Feb 2014 maze",
+    "created": "2014-06-10 10:25:52",
+    "last_featured": "2014-06-10 10:25:52",
+    "body_html": "<p>This is one of the first mazes I made after learning how to make <a href=\"http://lino3d.wordpress.com/2014/02/17/how-to-create-tileable-and-seamless-textures-with-gimp/\">seamless tiling in Gimp.</a> Offset layer is magic!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_feb_14_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_feb_14_maze_1000.png\" width=\"706\" height=\"998\" alt=\"made with Gimp and offset layer function\"></a><figcaption>travel from one big dot to the other</figcaption></figure>\n<details><summary>Solution</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_feb_14_maze_solved.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_feb_14_maze_solved_1000.png\" width=\"706\" height=\"998\" alt=\"solution\"></a><figcaption>solution</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "sarutahiko-coffee",
+    "title": "Sarutahiko coffee",
+    "created": "2014-06-17 10:52:35",
+    "last_featured": "2014-06-17 10:52:35",
+    "body_html": "<p>I made this maze at <a href=\"http://sarutahiko.co/\">Sarutahiko Coffee shop in Ebisu</a>. They have a fun friendly environment and great cocoa! <a href=\"http://www.timeout.jp/en/tokyo/venue/10937/Sarutahiko-Coffee\">English writeup on timeout.</a>jp</p>\n<p>It my first maze after I learned how to use the paths tool a bit more effectively.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jun_17_sarutahiko_coffee.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jun_17_sarutahiko_coffee_1000.png\" width=\"706\" height=\"998\" alt=\"Travel from 1 dot to 2 dots\"></a><figcaption>Travel from 1 dot to 2 dots</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "aba-and-shamana",
+    "title": "Aba and Shamana",
+    "created": "2014-06-24 01:55:55",
+    "last_featured": "2014-06-24 01:55:55",
+    "body_html": "<p>I am thrilled when I get to draw mazes for people to publish! I made this maze for the book <a href=\"http://www.abaandshamana.com/\">Aba and Shamana</a>, by <a href=\"http://www.abaandshamana.com/about-the-author/\">Cynthia L. Floriani</a>.</p>\n<p>Help Aba follow the paths to reach Shamana!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jun_24_aba_and_shamana.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jun_24_aba_and_shamana_1000.png\" width=\"730\" height=\"999\" alt=\"Help Aba reach Shamana\"></a><figcaption>Help Aba reach Shamana</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "takumi",
+    "title": "Takumi",
+    "created": "2014-07-01 11:13:49",
+    "last_featured": "2014-07-01 11:13:49",
+    "body_html": "<p>I made this maze while Takumi and Mikarin were at our house. Takumi seemed the most interested, though I wasn’t able to explain *why* I was drawing it.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jul_1_takumi.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jul_1_takumi_1000.png\" width=\"707\" height=\"999\" alt=\"Go in here and out there.\"></a><figcaption>Go in here and out there.</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "blank-shapes",
+    "title": "Blank Shapes",
+    "created": "2014-07-08 11:23:23",
+    "last_featured": "2014-07-08 11:23:23",
+    "body_html": "<p>This one started with the big empty shapes and then I added the angular border. I had been planning to do something like <a href=\"/2012/enlined-shapes/\">Enlined Shapes</a>, but ended up doing almost the opposite.</p>\n<p>Travel from one dot to the other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jul_8_blank_shapes.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jul_8_blank_shapes_1000.png\" width=\"1000\" height=\"706\" alt=\"blank_shapes\"></a></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "circles-march-2014",
+    "title": "Circles March 2014",
+    "created": "2014-07-15 11:28:51",
+    "last_featured": "2014-07-15 11:28:51",
+    "body_html": "<p>I have no idea why I called this Circles, but the interior jagged lines were created by creating a relatively tight grid in Gimp and telling the cursor to follow the grid.</p>\n<p>The start and end points are on the right, near the top.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_mar_30_circles.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_mar_30_circles_1000.png\" width=\"1000\" height=\"706\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "comedy-april-2014",
+    "title": "Comedy April 2014",
+    "created": "2014-07-22 11:36:39",
+    "last_featured": "2014-07-22 11:36:39",
+    "body_html": "<p>This maze uses a tiling technique that makes for interesting patterns and slightly faster maze-making. However, it makes the making so easy that the solving is too difficult for me personally. I use flood fill to make sure it’s solvable.</p>\n<p>Oh, and it’s called Comedy because I was watching Dave Chappelle and Louis C.K. when I made it.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jul_22_comedy.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jul_22_comedy_1000.png\" width=\"1000\" height=\"707\" alt=\"Start and end are the dots on the right\"></a><figcaption>Start and end are the dots on the right</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "white-metro-lines",
+    "title": "White Metro Lines",
+    "created": "2014-07-29 11:47:58",
+    "last_featured": "2014-07-29 11:47:58",
+    "body_html": "<p>This took a while to create. I started with a maze that followed a grid and then curved all the curves smoothly with meticulous cutting and pasting of quarter circles. I don’t know if there’s a faster way to do it with Gimp, but Travis was able to recreate something like this much more quickly with Illustrator, I think he said.</p>\n<p>If you follow the paths without turning sharply, it’s relatively difficult to travel between the white nodes that are diagonally opposite each other.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jul_29_white_lines.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jul_29_white_lines_1000.png\" width=\"1000\" height=\"707\" alt=\"travel like a train from stations in diagonally opposite corners\"></a><figcaption>travel like a train from stations in diagonally opposite corners</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "square-business-card-1",
+    "title": "square business card 1",
+    "created": "2014-08-05 12:10:00",
+    "last_featured": "2014-08-05 12:10:00",
+    "body_html": "<p>Travis had an interesting idea for a promotional tool: a business card creator! He made one at FabCafe in Shibuya based on this design.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_aug_5_square_business_card_1.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_aug_5_square_business_card_1_1000.png\" width=\"618\" height=\"441\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "ikenoue-june-2014",
+    "title": "Ikenoue June 2014",
+    "created": "2014-08-12 19:54:11",
+    "last_featured": "2014-08-12 19:54:11",
+    "body_html": "<p>I started this maze while on the train with Lin to Paola and Jon’s house.   Start at one of the small dots and travel to the other dot, using teleportation points as needed.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_aug_12_ikenoue.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_aug_12_ikenoue_1000.png\" width=\"706\" height=\"998\" alt=\"travel from small dot to small dot using teleportation symbols\"></a><figcaption>travel from small dot to small dot using teleportation symbols</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "cute-maze-for-zazie",
+    "title": "CUTE maze for Zazie",
+    "created": "2014-08-19 14:00:47",
+    "last_featured": "2014-08-19 14:00:47",
+    "body_html": "<p>Zazie was the first person to give me coins on http://dogeparty.io/   10,000 CUTE!!!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_aug_19_cute_maze_for_zazie.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_aug_19_cute_maze_for_zazie_1000.jpg\" width=\"862\" height=\"999\" alt=\"from asterisk to asterisk\"></a><figcaption>from asterisk to asterisk</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "crowded-mouse",
+    "title": "Crowded mouse",
+    "created": "2014-08-26 11:00:39",
+    "last_featured": "2014-08-26 11:00:39",
+    "body_html": "<p>In February, I titled the image “over there” as in where to go when solving the maze, but it looks so dense as I post it now that I prefer the name Crowded Mouse.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_aug_26_overthere.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_aug_26_overthere_1000.png\" width=\"707\" height=\"999\" alt=\"follow paths from this arrow to that arrow\"></a><figcaption>follow paths from this arrow to that arrow</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "framework-for-crowded-mouse",
+    "title": "Framework for Crowded Mouse",
+    "created": "2014-08-29 11:06:45",
+    "last_featured": "2014-08-29 11:06:45",
+    "body_html": "<p>Here are the first lines I drew for Crowded Mouse</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_aug_29_over_there.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_aug_29_over_there_1000.png\" width=\"707\" height=\"999\" alt=\"these are the first lines I drew for Crowded Mouse\"></a><figcaption>these are the first lines I drew for Crowded Mouse</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "downstairs",
+    "title": "downstairs",
+    "created": "2014-09-02 08:12:53",
+    "last_featured": "2014-09-02 08:12:53",
+    "body_html": "<p>There are times that I want to make mazes with one-way portions, and I recently figured out a way to do so that would kinda make sense without saying much.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_2_down_stairs.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_2_down_stairs_1000.png\" width=\"1000\" height=\"706\" alt=\"down stairs\"></a></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "softened-angles",
+    "title": "softened angles",
+    "created": "2014-09-09 17:32:57",
+    "last_featured": "2014-09-09 17:32:57",
+    "body_html": "<p>I recently saw a <a href=\"https://www.youtube.com/watch?v=2c6M5c9kuB4\">ten second tutorial on how to smooth lines in Gimp</a>.</p>\n<p>I used it to smooth the lines in this maze. The start and end points are in the upper right corner.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_9_softened_angles.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_9_softened_angles_1000.png\" width=\"1000\" height=\"625\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "perimeter-is-shortest",
+    "title": "perimeter is shortest",
+    "created": "2014-09-16 19:57:35",
+    "last_featured": "2014-09-16 19:57:35",
+    "body_html": "<p>The basic pattern for this maze was taken from a game level I made for a guy I met online. I hope to do some cross-promotion with his work and mine!</p>\n<p>This maze is quite easy no matter which way you solve it. One way is just very circuitous!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_16_perimeter_is_shortest.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_16_perimeter_is_shortest_1000.png\" width=\"1000\" height=\"731\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n<p>Click below for the wrong way to go!</p>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_16_interior_is_longest.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_16_interior_is_longest_1000.png\" width=\"1000\" height=\"731\" alt=\"don't go this way!\"></a><figcaption>don’t go this way!</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "swirly-waves-the-making-of",
+    "title": "swirly waves + the making of",
+    "created": "2014-09-23 22:13:21",
+    "last_featured": "2014-09-23 22:13:21",
+    "body_html": "<p>Start from one dot and go to the other dot.  Top left to bottom right is easier than the other way around.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_021_final.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_021_final_1000.png\" width=\"1000\" height=\"706\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n<p>Click the spoiler to see 20 steps how this was made, including the solution!</p>\n<details><summary>20 steps how this was made</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_001_base.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_001_base_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_001_base\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_002_line.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_002_line_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_002_line\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_003_shift.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_003_shift_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_003_shift\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_004_line.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_004_line_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_004_line\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_005_line.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_005_line_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_005_line\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_006_unshift.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_006_unshift_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_006_unshift\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_008_plan_deadends.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_008_plan_deadends_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_008_plan_deadends\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_009_shift_down.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_009_shift_down_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_009_shift_down\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_010_line.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_010_line_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_010_line\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_011_possible.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_011_possible_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_011_possible\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_012_tweaked.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_012_tweaked_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_012_tweaked\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_013_tiled.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_013_tiled_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_013_tiled\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_014_ends.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_014_ends_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_014_ends\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_016_test.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_016_test_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_016_test\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_017_border.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_017_border_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_017_border\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_018_hows_this.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_018_hows_this_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_018_hows_this\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_019_endpoints.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_019_endpoints_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_019_endpoints\"></a></figure><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_020_proof.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_23_how_i_make_tiled_mazes_020_proof_1000.png\" width=\"1000\" height=\"706\" alt=\"how_i_make_tiled_mazes_020_proof\"></a></figure></details>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "if-only-it-were-so-easy",
+    "title": "If only it were so easy",
+    "created": "2014-09-30 02:33:42",
+    "last_featured": "2014-09-30 02:33:42",
+    "body_html": "<p>I made this maze with lots of pointy angles instead of smooth curves.  Sometimes life plays hardball.  Curves coming next week!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_sep_30_if_only_it_were_so_easy.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_sep_30_if_only_it_were_so_easy_1000.png\" width=\"1000\" height=\"706\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "jack-square",
+    "title": "Jack Square",
+    "created": "2014-10-07 00:43:27",
+    "last_featured": "2014-10-07 00:43:27",
+    "body_html": "<p>jack&gt; How about having the maze start point be on the upper left corner. 3 exits can be on each corner, with the fourth right in the center, hopefully a large square in the center.</p>\n<p>jack&gt; Please use many rigid, straight lines and many 90 degree angles.</p>\n<p>How’s this?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_7_jack_square.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_7_jack_square_1000.png\" width=\"1000\" height=\"1000\" alt=\"four exits, but which is the entrance?\"></a><figcaption>four exits, but which is the entrance?</figcaption></figure>\n<p>I don’t know which is the start, but the connections are in the spoiler!</p>\n<details><summary>Spoiler</summary></details>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_7_jack_square_solved.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_7_jack_square_solved_1000.png\" width=\"1000\" height=\"1000\" alt=\"follow the red lines!\"></a><figcaption>follow the red lines!</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "ellipses-and-ribbons",
+    "title": "ellipses and ribbons",
+    "created": "2014-10-14 02:27:46",
+    "last_featured": "2014-10-14 02:27:46",
+    "body_html": "<p>Though the ribbons and parallel paths may look like they pass over and under each other, this maze is designed to be purely flat.</p>\n<p>There’s a very simple way to solve it, and a more complex way to solve it. Either way, the path does not cross any dark lines.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_white.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_white_1000.png\" width=\"1000\" height=\"706\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_solved.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_solved_1000.png\" width=\"1000\" height=\"706\" alt=\"solved\"></a><figcaption>solved</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "ellipses-and-ribbons-original",
+    "title": "ellipses and ribbons original",
+    "created": "2014-10-18 23:35:30",
+    "last_featured": "2014-10-18 23:35:30",
+    "body_html": "<p>When I exported the ellipses and ribbons maze, I had the what background layer invisible, but didn’t notice for some reason.  Here’s the maze as originally designed:</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_white.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_14_ellipses_with_ribbons_white_1000.png\" width=\"1000\" height=\"706\" alt=\"from dot to dot\"></a><figcaption>from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "hi-june-2014",
+    "title": "HI June 2014",
+    "created": "2014-10-21 21:34:56",
+    "last_featured": "2014-10-21 21:34:56",
+    "body_html": "<p>When I was little, I learned that HI could be read as HI if turned 90 degrees.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_jun_14_hi.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_jun_14_hi_1000.png\" width=\"1000\" height=\"679\" alt=\"travel from dot to dot on white paths\"></a><figcaption>travel from dot to dot on white paths</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "one-way-out",
+    "title": "One Way Out",
+    "created": "2014-10-28 20:21:22",
+    "last_featured": "2014-10-28 20:21:22",
+    "body_html": "<p>This maze was hand drawn on 色紙, white paperboard with gold trim.</p>\n<p>Travel between the lines from dot to dot.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_oct_28_one_way_out.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_oct_28_one_way_out_1000.jpg\" width=\"880\" height=\"999\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "blue-heart-maze",
+    "title": "Blue heart maze",
+    "created": "2014-11-04 01:52:59",
+    "last_featured": "2014-11-04 01:52:59",
+    "body_html": "<p>By request, a maze where the blue heart wins!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_nov_4_blue_heart_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_nov_4_blue_heart_maze_1000.png\" width=\"706\" height=\"998\" alt=\"blue heart maze\"></a></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "abandoned-mirror-concept",
+    "title": "Abandoned mirror concept",
+    "created": "2014-11-11 01:01:56",
+    "last_featured": "2014-11-11 01:01:56",
+    "body_html": "<p>I drew a few straight lines and considered making a mirror maze, but have no way to easily measure the angles to make sure they’re precise.  So I abandoned the mirror concept and just drew in some other lines.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_nov_11_abandoned_mirror_concept.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_nov_11_abandoned_mirror_concept_1000.png\" width=\"706\" height=\"998\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "disruptive-technologies",
+    "title": "disruptive technologies",
+    "created": "2014-11-18 01:12:37",
+    "last_featured": "2014-11-18 01:12:37",
+    "body_html": "<p>Using the same start, end, and initial lines, I drew this while listening to <a href=\"https://www.youtube.com/watch?v=xUNGFZDO8mM\">Andreas M. Antonopoulos educate the Senate of Canada about Bitcoin</a>.</p>\n<p>Start at the start and end at the end!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_nov_18_disruptive_technologies.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_nov_18_disruptive_technologies_1000.png\" width=\"706\" height=\"998\" alt=\"disruptive technologies\"></a></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "traveling-teleporter",
+    "title": "traveling teleporter",
+    "created": "2014-11-25 01:32:00",
+    "last_featured": "2014-11-25 01:32:00",
+    "body_html": "<p>This reminds me of the traveling salesman problem, but is nothing like that.</p>\n<p>Use each pair of teleports while traveling from one dot to the other, but while traveling conventionally, don’t cross any black lines or your own path.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_nov_25_traveling_teleports.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_nov_25_traveling_teleports_1000.png\" width=\"706\" height=\"998\" alt=\"don't cross your own path\"></a><figcaption>don’t cross your own path</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "square-rims",
+    "title": "Square Rims",
+    "created": "2014-12-02 00:26:37",
+    "last_featured": "2014-12-02 00:26:37",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_dec_2_square_rims.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_dec_2_square_rims_1000.png\" width=\"736\" height=\"999\" alt=\"Travel from dot to dot between black lines\"></a><figcaption>Travel from dot to dot between black lines</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "piece-of-cake",
+    "title": "Piece of Cake",
+    "created": "2014-12-09 00:29:44",
+    "last_featured": "2014-12-09 00:29:44",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_dec_9_piece_of_cake.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_dec_9_piece_of_cake_1000.png\" width=\"756\" height=\"999\" alt=\"Travel from dot to dot\"></a><figcaption>Travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "might-be-mitosis",
+    "title": "Might be Mitosis",
+    "created": "2014-12-16 00:32:21",
+    "last_featured": "2014-12-16 00:32:21",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_dec_16_might_be_mitosis.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_dec_16_might_be_mitosis_1000.png\" width=\"752\" height=\"999\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "metabolize",
+    "title": "Metabolize",
+    "created": "2014-12-23 00:34:20",
+    "last_featured": "2014-12-23 00:34:20",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_dec_23_metabolize.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_dec_23_metabolize_1000.png\" width=\"760\" height=\"998\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2014,
+    "slug": "big-dots",
+    "title": "Big Dots",
+    "created": "2014-12-30 00:37:19",
+    "last_featured": "2014-12-30 00:37:19",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2014/2014_dec_30_big_dots.png\"><img src=\"https://b.robnugen.com/art/mazes/2014/2014_dec_30_big_dots_1000.png\" width=\"788\" height=\"999\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "coral",
+    "title": "Coral",
+    "created": "2015-01-06 00:20:13",
+    "last_featured": "2015-01-06 00:20:13",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jan_6_coral.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jan_6_coral_1000.png\" width=\"713\" height=\"999\" alt=\"From dot to dot\"></a><figcaption>From dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "pink-and-green-and-green-and-pink",
+    "title": "Pink and Green and Green and Pink",
+    "created": "2015-01-13 00:29:56",
+    "last_featured": "2015-01-13 00:29:56",
+    "body_html": "<p>Here are two mazes for the price of one! In each case, they are drawn on paperboard called “shikishi” (色紙) in Japanese. In each case they have their own permalinks.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jan_13_pink_and_green.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jan_13_pink_and_green_1000.jpg\" width=\"846\" height=\"998\" alt=\"Under pink and green lines, travel along noodle paths from start to finish\"></a><figcaption>Under pink and green lines, travel along noodle paths from start to finish</figcaption></figure>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jan_13_green_and_pink.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jan_13_green_and_pink_1000.jpg\" width=\"836\" height=\"999\" alt=\"http://art.robnugen.com/gp1\"></a><figcaption>Under green and pink lines, follow noodle paths from start to finish</figcaption></figure>\n<p><a href=\"http://art.robnugen.com/pg1\">http://art.robnugen.com/pg1</a></p>\n<p><a href=\"http://art.robnugen.com/gp1\">http://art.robnugen.com/gp1</a></p>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "happy-you",
+    "title": "Happy You",
+    "created": "2015-01-20 00:43:30",
+    "last_featured": "2015-01-20 00:43:30",
+    "body_html": "<p>Happy U is happy if you can travel from dot to dot.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jan_20_happy_you.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jan_20_happy_you_1000.png\" width=\"1000\" height=\"713\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "four-exits-for-skankingrove",
+    "title": "Four exits for skankingrove",
+    "created": "2015-01-27 00:13:01",
+    "last_featured": "2015-01-27 00:13:01",
+    "body_html": "<p>browsing <a href=\"http://www.reddit.com/r/mazes/\">/r/mazes</a>, I saw a <a href=\"http://www.reddit.com/r/mazes/comments/2szfrw/request_custom_maze_with_a_couple_specific/\">request for a maze</a>.  I happened to have some free time so I drew this in a few hours.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jan_27_four_exits_for_skankingrove.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jan_27_four_exits_for_skankingrove_1000.png\" width=\"1000\" height=\"706\" alt=\"choose an exit on edge of maze; try to get there from central space\"></a><figcaption>choose an exit on edge of maze; try to get there from central space</figcaption></figure>\n<p>See <a href=\"http://imgur.com/a/3yjQR\">step by step for this maze on imgur</a></p>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "slideways",
+    "title": "Slideways",
+    "created": "2015-02-03 00:23:24",
+    "last_featured": "2015-02-03 00:23:24",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_3_slideways.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_3_slideways_1000.png\" width=\"713\" height=\"999\" alt=\"Travel from dot to dot\"></a><figcaption>Travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "stanley-hotel-maze-submission",
+    "title": "Stanley Hotel maze submission",
+    "created": "2015-02-10 00:48:34",
+    "last_featured": "2015-02-10 00:48:34",
+    "body_html": "<p>The Stanley Hotel hosted a competition to design a maze for their front courtyard. I submitted an entry, along with 328 other peeps.</p>\n<p>I don’t think the winning design is much of a “maze”, but I agree it’s prettier than my version (partly by brightening the colors given in the key).</p>\n<p><a href=\"http://www.eptrail.com/estes-park-news/ci_27454966/video-winning-stanley-hotel-hedge-maze-design-comes\">Winner</a>! (<a href=\"https://archive.today/S4ewB\">archive link</a>)</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_stanley_hotel_winning_design.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_stanley_hotel_winning_design_1000.jpg\" width=\"654\" height=\"505\" alt=\"Stanley Hotel winning design\"></a><figcaption>Stanley Hotel winning submission by Mairim Dallaryan Standing</figcaption></figure>\n<p>Runner up (ahem)</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_stanley_hotel_maze_submission.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_stanley_hotel_maze_submission_1000.png\" width=\"1000\" height=\"772\" alt=\"Rob Nugen Stanley Hotel maze 2015\"></a><figcaption>Stanley Hotel submission by Rob Nugen</figcaption></figure>\n<p>I met Jeremy who also submitted a maze! I like his designs a lot:</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_wild_maze.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_wild_maze_1000.jpg\" width=\"864\" height=\"668\" alt=\"Jeremy's wild maze\"></a><figcaption>Wild maze by Jeremy Jennings (jin.art2d2 on gmail.com)</figcaption></figure>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_jeremy_maze.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_10_jeremy_maze_1000.jpeg\" width=\"864\" height=\"668\" alt=\"Shine maze by Jeremy Jennings (jin.art2d2 on gmail.com)\"></a><figcaption>Shine maze by Jeremy Jennings (jin.art2d2 on gmail.com)</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "burger",
+    "title": "Burger",
+    "created": "2015-02-17 00:02:26",
+    "last_featured": "2015-02-17 00:02:26",
+    "body_html": "<p>Graeme asked me to make a maze with the word BURGER in the middle.  It’s based on a design he sent me.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_17_burger.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_17_burger_1000.jpeg\" width=\"1000\" height=\"532\" alt=\"from one open area to the other\"></a><figcaption>from one open area to the other</figcaption></figure>\n<p>Click here for the solution!</p>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_17_burger_solved.jpeg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_17_burger_solved_1000.jpeg\" width=\"1000\" height=\"529\" alt=\"follow the green line\"></a><figcaption>follow the green line</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "tasty-burger",
+    "title": "Tasty Burger",
+    "created": "2015-02-24 00:29:48",
+    "last_featured": "2015-02-24 00:29:48",
+    "body_html": "<p>Another one for Graeme!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_feb_24_hamburger.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_feb_24_hamburger_1000.png\" width=\"1000\" height=\"882\" alt=\"hamburger\"></a></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "plus-spiral",
+    "title": "Plus Spiral",
+    "created": "2015-03-03 00:48:16",
+    "last_featured": "2015-03-03 00:48:16",
+    "body_html": "<p>This maze includes a spiral and maybe a plus sign, though it’s sideways.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_3_plus_spiral.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_3_plus_spiral_1000.png\" width=\"713\" height=\"999\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "nine-panel-maze",
+    "title": "Nine Panel Maze",
+    "created": "2015-03-10 00:39:00",
+    "last_featured": "2015-03-10 00:39:00",
+    "body_html": "<p>This is hardly a maze, but the panels form a maze-forming puzzle!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_10_9_panels_form_a_puzzle.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_10_9_panels_form_a_puzzle_1000.jpg\" width=\"856\" height=\"999\" alt=\"9 panels\"></a><figcaption>Travel from dot to dot (in top area of bottom center panel)</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "clover-by-becca",
+    "title": "Clover by Becca",
+    "created": "2015-03-17 00:56:57",
+    "last_featured": "2015-03-17 00:56:57",
+    "body_html": "<p>The <a href=\"http://beccadinasour.deviantart.com/art/Clover-heart-2-168034921\">background image</a> was taken by <a href=\"http://beccadinasour.deviantart.com/\">Becca M</a>, and its license means this maze is <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC licensed</a>.</p>\n<p>Can you <em>complete</em> the maze? If you do, tweet your version if you’d like me to post it!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_17_clover_heart_2_by_beccadinasour.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_17_clover_heart_2_by_beccadinasour_1000.png\" width=\"1000\" height=\"750\" alt=\"Clover_heart_2_by_Beccadinasour\"></a></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "fifty-dots",
+    "title": "Fifty dots",
+    "created": "2015-03-24 01:37:03",
+    "last_featured": "2015-03-24 01:37:03",
+    "body_html": "<p>Travel from the top left corner and reach the dotted areas in ascending order of quantity. For an extra challenge, do so without crossing your path!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_24_fifty_dots.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_24_fifty_dots_1000.png\" width=\"966\" height=\"999\" alt=\"dot's right!\"></a><figcaption>Travel from dot to dot dot, to dot dot dot, to dot dot dot dot, to dot dot dot dot dot, to dot dot dot dot dot dot, to dot dot dot dot dot dot dot, to dot dot dot dot dot dot dot dot, to dot dot dot dot dot dot dot dot dot, to dot dot dot dot dot dot dot dot dot dot!</figcaption></figure>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_24_fifty_dots_solved.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_24_fifty_dots_solved_1000.png\" width=\"966\" height=\"999\" alt=\"dots so easy!\"></a><figcaption>dots so easy!</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "yagisan",
+    "title": "yagisan",
+    "created": "2015-03-31 00:13:25",
+    "last_featured": "2015-03-31 00:13:25",
+    "body_html": "<p>This maze features nice curvy lines made with bezier curves and then some straight lines which make the maze just a bit trickier to solve.</p>\n<p>Travel on white paths from dot to dot in upper left and lower right corners.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_mar_31_yagisan.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_mar_31_yagisan_1000.png\" width=\"706\" height=\"998\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "flippy-flopped",
+    "title": "Flippy Flopped",
+    "created": "2015-04-07 01:00:06",
+    "last_featured": "2015-04-07 01:00:06",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_7_flippy_flopped.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_7_flippy_flopped_1000.png\" width=\"706\" height=\"998\" alt=\"from one small circle to the other\"></a><figcaption>from one small circle to the other</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "for-perfectprose",
+    "title": "for perfectprose",
+    "created": "2015-04-14 00:46:12",
+    "last_featured": "2015-04-14 00:46:12",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_14_for_perfectprose.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_14_for_perfectprose_1000.png\" width=\"1000\" height=\"1000\" alt=\"follow the arrows\"></a><figcaption>follow the arrows</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "four-levels-of-difficulty",
+    "title": "four levels of difficulty",
+    "created": "2015-04-21 01:29:29",
+    "last_featured": "2015-04-21 01:29:29",
+    "body_html": "<p>From dot to dot, easy as pie.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_01_easy_a3.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_01_easy_a3_1000.jpg\" width=\"1000\" height=\"718\" alt=\"01 easy a3\"></a></figure>\n<p>From dot to dot, easy if you remember the original path.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_02_moderate_a3.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_02_moderate_a3_1000.jpg\" width=\"1000\" height=\"708\" alt=\"02 moderate a3\"></a></figure>\n<p>From dot to dot, wait I thought it would be easy.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_03_tough_a3.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_03_tough_a3_1000.jpg\" width=\"1000\" height=\"707\" alt=\"03 tough a3\"></a></figure>\n<p>From dot to dot?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_04_hard_a3.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_21_04_hard_a3_1000.jpg\" width=\"1000\" height=\"712\" alt=\"04 hard a3\"></a></figure>\n<p>Tune in next week for an insane version!</p>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "fifth-level-of-difficulty",
+    "title": "Fifth Level (of difficulty)",
+    "created": "2015-04-28 10:20:34",
+    "last_featured": "2015-04-28 10:20:34",
+    "body_html": "<p>Continuing our series from last week: the fifth maze!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_apr_28_fifth_level.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_apr_28_fifth_level_1000.jpg\" width=\"1000\" height=\"713\" alt=\"dizzy?\"></a><figcaption>dizzy?</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "welcome-to-the-festival",
+    "title": "welcome to the festival!",
+    "created": "2015-05-05 22:39:26",
+    "last_featured": "2015-05-05 22:39:26",
+    "body_html": "<p>Feeling thirsty on our way to the festival, but the beer is way over there!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_may_5_welcome_to_the_festival.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_may_5_welcome_to_the_festival_1000.png\" width=\"1000\" height=\"799\" alt=\"welcome to the festival\"></a></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "ski-lifts-maze-for-darcey",
+    "title": "Ski lifts maze for Darcey",
+    "created": "2015-05-12 02:20:26",
+    "last_featured": "2015-05-12 02:20:26",
+    "body_html": "<p>Enter the ski lift on the left, exit the ski slope on the right…  You can only travel up the lifts and down the slopes.  Sorry, no backtracking!  🙂</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_may_12_simple_mountain_maze_for_darcey.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_may_12_simple_mountain_maze_for_darcey_1000.png\" width=\"1000\" height=\"706\" alt=\"Enter the ski lift on the left, exit the ski slope on the right!\"></a><figcaption>Enter the ski lift on the left, exit the ski slope on the right!</figcaption></figure>\n<p>Solution below!</p>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_may_12_simple_mountain_solution_for_darcey.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_may_12_simple_mountain_solution_for_darcey_1000.png\" width=\"1000\" height=\"706\" alt=\"simple mountain solution for Darcey\"></a></figure></details>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "easy-hand-drawn-shape-maze",
+    "title": "easy hand drawn shape maze",
+    "created": "2015-05-19 00:32:20",
+    "last_featured": "2015-05-19 00:32:20",
+    "body_html": "<p>Busy busy busy recently and the maze per week deadline says hellooo every week!  Strange that!</p>\n<p>Enjoy this easy one while you can!  I plan to make a super complex maze based on this one, so get ready for that next week!!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_may_19_hand_drawn_shape_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_may_19_hand_drawn_shape_maze_1000.png\" width=\"1000\" height=\"706\" alt=\"Travel from small dot in top left down to bottom right.\"></a><figcaption>Travel from small dot in top left down to bottom right.</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "challenging-hand-drawn-shape-maze",
+    "title": "challenging hand drawn shape maze",
+    "created": "2015-05-26 23:00:13",
+    "last_featured": "2015-05-26 23:00:13",
+    "body_html": "<p>Here’s stage two of the maze from last week. This one is a bit more difficult than last week, but not as difficult as next week!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_may_26_challenging_hand_drawn_shape_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_may_26_challenging_hand_drawn_shape_maze_1000.png\" width=\"1000\" height=\"706\" alt=\"travel from one dot to the other!\"></a><figcaption>travel from one dot to the other!</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "wolf-maze-for-karen",
+    "title": "Wolf maze for Karen",
+    "created": "2015-06-02 00:05:59",
+    "last_featured": "2015-06-02 00:05:59",
+    "body_html": "<p>We interrupt our regularly scheduled program… for a wolf!</p>\n<p>There are two dots near the wolf’s nose which represent secondary goals. If you skip those, it’s easy to travel from arrow to arrow!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_2_karen_wolf.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_2_karen_wolf_1000.png\" width=\"706\" height=\"999\" alt=\"travel from arrow to arrow, via the dots!\"></a><figcaption>travel from arrow to arrow, via the dots!</figcaption></figure>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_2_karen_wolf_solution.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_2_karen_wolf_solution_1000.png\" width=\"706\" height=\"999\" alt=\"solved!\"></a><figcaption>solved!</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "sign-of-the-times",
+    "title": "Sign of the times?",
+    "created": "2015-06-09 23:15:44",
+    "last_featured": "2015-06-09 23:15:44",
+    "body_html": "<p>Several countries are actively in the process of legalizing marijuana, so perhaps that’s why I got a request for a bong maze!</p>\n<p>In one opening and out the other!</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_9_bong_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_9_bong_maze_1000.png\" width=\"930\" height=\"999\" alt=\"in and out again\"></a><figcaption>in and out again</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "crete-maze-for-katerina",
+    "title": "Crete maze for Katerina",
+    "created": "2015-06-16 00:45:07",
+    "last_featured": "2015-06-16 00:45:07",
+    "body_html": "<p>Can you escape Crete?  Travel from the dot (Palace of Knossos) to the arrow (Heraklion port) to escape the minotaur! </p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_16_trimmed.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_16_trimmed_1000.png\" width=\"1000\" height=\"353\" alt=\"From the dot to the arrow\"></a><figcaption>From the dot to the arrow</figcaption></figure>\n<details><summary>Spoiler</summary><figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_16_trimmed_solved.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_16_trimmed_solved_1000.png\" width=\"1000\" height=\"353\" alt=\"solved!\"></a><figcaption>solved!</figcaption></figure></details>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "labyrinth-like-maze-for-katerina",
+    "title": "Labyrinth-like maze for Katerina",
+    "created": "2015-06-23 14:22:16",
+    "last_featured": "2015-06-23 14:22:16",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_23_labyrinth_simple.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_23_labyrinth_simple_1000.png\" width=\"704\" height=\"999\" alt=\"from top to bottom, *not* through the middle\"></a><figcaption>from top to bottom, *not* through the middle</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "swirly-bong-maze",
+    "title": "Swirly bong maze",
+    "created": "2015-06-30 00:48:38",
+    "last_featured": "2015-06-30 00:48:38",
+    "body_html": "<p>With more swirls and curls, this maze is my first to have lines behind the path which don’t affect the path.</p>\n<p>Can you swirl your way in one entrance and out the other?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jun_30_final_bong_maze.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jun_30_final_bong_maze_1000.png\" width=\"931\" height=\"1000\" alt=\"swirly curly\"></a></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "七夕-2015",
+    "title": "七夕 2015",
+    "created": "2015-07-07 23:40:50",
+    "last_featured": "2015-07-07 23:40:50",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jul_7_tanabata.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jul_7_tanabata_1000.png\" width=\"1000\" height=\"706\" alt=\"Help the long lost dots reach each other over the river using the rainbow bridge\"></a><figcaption>Help the long lost dots reach each other over the river using the rainbow bridge</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "chalkboard-maze-2",
+    "title": "Chalkboard maze #2",
+    "created": "2015-07-14 00:30:03",
+    "last_featured": "2015-07-14 00:30:03",
+    "body_html": "<p>Someone doesn’t have a queue of mazes queued up!</p>\n<p>Here’s one I drew this morning before my lesson.</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jul_14_chalkboard_maze.jpg\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jul_14_chalkboard_maze_1000.jpg\" width=\"1000\" height=\"750\" alt=\"from S to G\"></a><figcaption>from S to G</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "three-stripes",
+    "title": "three stripes",
+    "created": "2015-07-21 01:15:11",
+    "last_featured": "2015-07-21 01:15:11",
+    "body_html": "<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jul_21_stripes.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jul_21_stripes_1000.png\" width=\"1000\" height=\"706\" alt=\"travel from dot to dot\"></a><figcaption>travel from dot to dot</figcaption></figure>\n"
+  },
+  {
+    "year": 2015,
+    "slug": "bottom-left-middle-right",
+    "title": "Bottom Left Middle Right",
+    "created": "2015-07-28 15:09:40",
+    "last_featured": "2015-07-28 15:09:40",
+    "body_html": "<p>This misnamed maze features a lot of bezier curves and two elliptic bites taken out of the sides.</p>\n<p>Without exiting the maze area, can you get from one dot to the other?</p>\n<figure class=\"maze\"><a href=\"https://b.robnugen.com/art/mazes/2015/2015_jul_28_bottom_left_middle_right.png\"><img src=\"https://b.robnugen.com/art/mazes/2015/2015_jul_28_bottom_left_middle_right_1000.png\" width=\"706\" height=\"998\" alt=\"From dot to dot while staying between the black lines.\"></a><figcaption>From dot to dot while staying between the black lines.</figcaption></figure>\n"
+  }
+]
