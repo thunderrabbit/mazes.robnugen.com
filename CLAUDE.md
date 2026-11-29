@@ -274,7 +274,7 @@ the current file. The URL only has to change.
 - Use `\PrintRob\Debug::printRob($variable)` for debugging (similar to `var_dump` but formatted)
 
 ### Deploying a branch
-- `deploy_to_dh.sh` pushes the current branch to `origin`, then over ssh runs
+- `deploy_mazes_to_dh.sh` pushes the current branch to `origin`, then over ssh runs
   `git restore .` and `git pull` in the server's checkout. With `PULL_URL` empty the server
   pulls over https, so a public repo needs no GitHub key there; `PULL_URL="origin"` pulls
   over ssh with the server's deploy key.
@@ -282,7 +282,7 @@ the current file. The URL only has to change.
   while `DEST` is still `"example"`.
 - **Only this template repo** (`new-DH-user-site`, checked out as base.robnugen.com) keeps
   `example` committed. Its filled-in copy is hidden with
-  `git update-index --skip-worktree deploy_to_dh.sh`; `--no-skip-worktree` it, restore the
+  `git update-index --skip-worktree deploy_mazes_to_dh.sh`; `--no-skip-worktree` it, restore the
   placeholders, commit, then refill and re-hide. Never commit a real host here.
 - It updates an installed site only. The first install is the git checkout above. A site
   whose server has a deploy key sets `PULL_URL="origin"`.
