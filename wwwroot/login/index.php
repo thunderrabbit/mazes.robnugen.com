@@ -19,7 +19,7 @@ include_once $matches[1] . '/prepend.php';
 
 if ($is_logged_in->isLoggedIn()) {
     // Already in (remember-me cookie, or the POST below on a previous request).
-    header(header: "Location: /");
+    header(header: "Location: /profile/");
     exit;
 }
 
@@ -36,7 +36,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if ($result === \Auth\LoginResult::Success) {
-        header(header: "Location: /");
+        header(header: "Location: /profile/");
         exit;
     }
     // One message for every bad credential. Saying which half was wrong tells
@@ -52,4 +52,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
 $page->setTemplate("login/index.tpl.php");
 $page->set("login_error", $login_error);
+$page->set("allow_registration", $config->allow_registration);
 $page->echoToScreen();

@@ -39,6 +39,9 @@
                         </div>
                     </fieldset>
                 </form>
+                <?php if (($allow_registration ?? false) === true): ?>
+                <p class="RegisterLink">No account yet? <a href="/login/register.php">Register</a></p>
+                <?php endif; ?>
             </div>
         </div>
         <div class="fix"></div>
