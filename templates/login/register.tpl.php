@@ -8,6 +8,7 @@
         <meta name="description" content=""/>
         <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/theme.css">
         <link rel="stylesheet" href="/css/<?= \Version\Site::SEMVER ?>/styles.css">
+        <script src="/js/<?= \Version\Site::SEMVER ?>/send-as-hex.js"></script>
     </head>
     <body><!-- Register form area -->
         <div class="PageWrapper">
@@ -24,13 +25,13 @@
 
                         <div class="PageRow noborder">
                             <label for="req2">Password:</label>
-                            <div class="PageInput"><input type="password" name="pass" class="validate[required]" id="req2" minlength="<?= \Auth\PasswordPolicy::MIN_CHARACTERS ?>" autocomplete="new-password" /></div>
+                            <div class="PageInput"><input type="password" name="pass" data-send-as-hex class="validate[required]" id="req2" minlength="<?= \Auth\PasswordPolicy::MIN_CHARACTERS ?>" autocomplete="new-password" /></div>
                             <div class="fix">At least <?= \Auth\PasswordPolicy::MIN_CHARACTERS ?> characters. Several unrelated words work well.</div>
                         </div>
 
                         <div class="PageRow noborder">
                             <label for="req3">Confirm:</label>
-                            <div class="PageInput"><input type="password" name="pass_verify" class="validate[required]" id="req3" /></div>
+                            <div class="PageInput"><input type="password" name="pass_verify" data-send-as-hex class="validate[required]" id="req3" /></div>
                             <div class="fix"></div>
                         </div>
                         <?php if (!empty($creating_admin_user)): ?>
