@@ -52,4 +52,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
 $page->setTemplate("login/index.tpl.php");
 $page->set("login_error", $login_error);
+$page->set("allow_registration", $config->allow_registration);
 $page->echoToScreen();
