@@ -306,3 +306,59 @@ Nothing blocks the build. The cutover details above wait for that day.
   small PHP endpoint.
 - **Project 3, a wild idea, not a commitment:** logged-in visitors make
   mazes, checked for naughtiness by an AI and then a person.
+
+## Where it stands (29 Nov 2026, 22:07 ACDT)
+
+Built, on branch `add-mazes` (cut from `maze-site`, opened by "BEGIN adding
+mazes"). Not deployed. Every task of the plan up to the local try-out is
+done; the unit suite, phpcs and PHPStan pass.
+
+Already true on the server before this branch: the web root is `wwwroot`,
+the site is installed by git, PHP is 8.6, registration is open.
+
+What differs from this design and the plan, all drMazey's calls:
+
+- **One address is in Japanese.** `/2015/七夕-2015/` was a WordPress post.
+  A slug may therefore be lower-case letters and digits of any script, with
+  hyphens. Dots and slashes are still refused, which is what keeps a slug
+  from naming another folder.
+- **Ten posts had a "spoiler", not one.** Each became a `<details>`. The
+  making-of post says "20 steps how this was made"; the February 2014 post,
+  whose own box said "Solution", says "Solution"; the other eight say
+  "Spoiler", the plugin's own word. Rob may want other words: they are in
+  `SPOILER_SUMMARY_BY_SLUG` in `scripts/clean_posts.py`, though the posts
+  as fetched are now only in git history (`134b609`).
+- **No tables survive.** Every table in the posts was the spoiler plugin's
+  own frame.
+- **An image with no alt text gets the maze's title** as its alt.
+- **`wwwroot/index.html` is no longer tracked.** The hand-written top page
+  stays on the server until a deploy removes it; from then until the first
+  "Rebuild mazes", `/` passes visitors on to `/profile/`.
+- **The local try-out copies the checkout** into the container when it
+  starts instead of mounting it writable, so the pages the site writes
+  never land in the checkout. `docker/README.md` has the steps.
+- **Static pages say `charset=UTF-8`** in their Content-Type.
+- The mazes file is `mazes/mazes.json`; the cleaning script is Python.
+
+Left for the server, each with Rob: deploy; apply `02_devices` and
+`03_mazes` from the dashboard; press **Rebuild mazes**; install the cron
+line that is in the header of `scripts/feature_today.php`.
+
+### The 32 commits on old `master` since `64cb457` (step vi)
+
+None is carried over. Each was read with `git show --stat`.
+
+| Commits | What they did | Serves this design? |
+|---|---|---|
+| `99347a5`, `cbb61c0` | `.gitignore` lines | No: the template's `.gitignore` covers them. |
+| `769fa13` | Removed the template's sample schema | No: upstream removed it. |
+| `55896b3`, `c71a374`, `b98ac35` | A `mazes` table in `02_mazes`, auto-applied | No: the table here is keyed by year and slug with a "last featured" time, in `03_mazes`. |
+| `ad12a66` | A URL note in `ConfigSample.php` | No: that file is gone upstream. |
+| `10c3707`, `28dfc3a`, `da3837a`, `a7d014e` | Scripts reading the WordPress export | No: the export is 11 posts short. The posts came from the live site's API. |
+| `6865f8b`, `702d6b9`, `b0ceccf`, `4072c0e`, `e4a972f`, `5f81eeb` | A `Mazes` class, two templates and routing in `index.php`, every page through PHP | No: approach A. Pages here are static files. |
+| `58a3074` | Agent skills for deploying | No: `deploy_mazes_to_dh.sh` and the `setup-this-new-site` skill do that. |
+| `de40885`, `a1db864`, `fca018c`, `f3dc907`, `0ef937b`, `f9b8a8b`, `4a9833f` | The WordPress export, trimmed by hand | No: same reason as the scripts. |
+| `7ad67ba`, `45d2401` | `extract_maze.php` and one hand-made page under `wwwroot/mazes/` | No: different addresses, and pages are generated. |
+| `f807a0c` | A marker file for the February work | No. |
+| `5edcefd`, `c28414a`, `ec404f7` | Image migration scripts, one more hand-made page | No: the images were renamed and uploaded in Part 1. |
+| `0090ef7` | Rob's README note of 12 Feb 2026 | No: it describes where the February attempt stopped. |
