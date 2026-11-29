@@ -17,7 +17,7 @@
 # panel made; never rsync the tree). The setup-this-new-site skill drives it.
 set -e
 
-DEST="amazeaweek"               # an ssh Host from ~/.ssh/config
+DEST="mazes"                    # an ssh Host from ~/.ssh/config
 DEST_PATH="mazes.robnugen.com"    # project root on the server, relative to ~
 
 # Empty: the server pulls over https, which needs no GitHub key on the
