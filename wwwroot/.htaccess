@@ -5,6 +5,10 @@
 # what answers before the first rebuild has written it.
 DirectoryIndex index.html index.php
 
+# The pages are UTF-8 (one maze's title is in Japanese) and say so themselves.
+# This says it in the Content-Type too.
+AddDefaultCharset UTF-8
+
 # A static page never runs prepend.php, so it gets the same headers here that
 # Security\Headers::all() sends. Tests/Unit/HtaccessTest.php holds the two
 # together: change one and the test names the other.
