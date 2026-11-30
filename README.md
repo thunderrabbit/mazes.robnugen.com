@@ -179,18 +179,18 @@ defaults included; trim it to what this site sets if you like.
 
 ## 🚀 Deploying a branch
 
-`deploy_to_dh.sh` pushes the current branch to `origin`, then pulls it on the server over
+`deploy_mazes_to_dh.sh` pushes the current branch to `origin`, then pulls it on the server over
 ssh (after a `git restore .` there). The server pulls over https, so a public repo needs
 no GitHub key on the DreamHost user.
 
 ```bash
 # edit DEST and DEST_PATH inside it, commit that, then:
-./deploy_to_dh.sh
+./deploy_mazes_to_dh.sh
 ```
 
 In your own site, commit the filled-in script. Only the `new-DH-user-site` template keeps
 `DEST="example"` committed (it hides its own filled-in copy with
-`git update-index --skip-worktree deploy_to_dh.sh`), so clones don't inherit its host.
+`git update-index --skip-worktree deploy_mazes_to_dh.sh`), so clones don't inherit its host.
 It only updates an installed site; the first copy is the git checkout in step 4. A site
 whose server has a deploy key sets `PULL_URL="origin"` so the pull goes over ssh.
 

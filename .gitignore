@@ -14,3 +14,7 @@ Tests/_envs/
 Tests/Support/_generated/*
 !Tests/Support/_generated/.gitkeep
 *~
+# Written by the "Rebuild mazes" button and the hourly job (Maze\StaticSite),
+# so a deploy leaves them alone.
+/wwwroot/index.html
+/wwwroot/[12][0-9][0-9][0-9]/
