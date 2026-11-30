@@ -119,6 +119,8 @@ final readonly class NewMazeForm
     public function year(): int
     {
         $this->mustBeGood();
+        // @infection-ignore-all PHP reads "2026-11-30" as 2026 with or without
+        // the substr, so no test can tell. It stays to say which part is meant.
         return (int) substr($this->date, 0, 4);
     }
 
@@ -187,6 +189,8 @@ final readonly class NewMazeForm
                 $rows[$index][$field] = $value;
             }
         }
+        // @infection-ignore-all The rows are filled in order from lists, so this
+        // changes nothing. It is how PHPStan knows the result is a list.
         return array_values($rows);
     }
 

@@ -236,6 +236,23 @@ class MazeNewMazeFormTest extends Unit
         $this->assertSame(['one'], array_column($form->images, 'caption'));
     }
 
+    public function testImagesAfterABadOneAreStillChecked(): void
+    {
+        $form = NewMazeForm::fromPost(self::post([
+            'image_full' => ['https://evil.example/x.png', self::FULL, self::FULL],
+            'image_w1000' => [self::W1000, self::W1000, self::W1000],
+            'image_width' => ['1000', '1000', '0'],
+            'image_height' => ['750', '750', '750'],
+            'image_caption' => ['one', 'two', 'three'],
+        ]));
+
+        $this->assertSame([
+            'Image 1 is not one badmin filed. Remove it and upload again.',
+            'Image 3 is not one badmin filed. Remove it and upload again.',
+        ], $form->problems);
+        $this->assertSame(['two'], array_column($form->images, 'caption'));
+    }
+
     public function testAFieldPostedAsAListReadsAsEmpty(): void
     {
         $this->assertSame(['Give the maze a title.'], self::problems(['title' => ['x']]));
@@ -271,6 +288,13 @@ class MazeNewMazeFormTest extends Unit
         $this->assertSame(['A maze is already at /2026/new-one/.'], $form->problems);
         $this->assertSame('New one', $form->title);
         $this->assertCount(1, $form->images);
+    }
+
+    public function testWithProblemKeepsTheProblemsAlreadyThere(): void
+    {
+        $form = NewMazeForm::fromPost(self::post(['title' => '']))->withProblem('Another.');
+
+        $this->assertSame(['Give the maze a title.', 'Another.'], $form->problems);
     }
 
     public function testAFormWithProblemsCannotBeSaved(): void
