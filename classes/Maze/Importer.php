@@ -15,7 +15,7 @@ namespace Maze;
  * file is removed. An existing maze's "last featured" time is never
  * touched: the file's value is only where a new maze starts.
  */
-final class Importer
+final readonly class Importer
 {
     private const string TIME_FORMAT = 'Y-m-d H:i:s';
 

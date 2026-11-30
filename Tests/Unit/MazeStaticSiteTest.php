@@ -143,7 +143,7 @@ class MazeStaticSiteTest extends Unit
         mkdir("$this->wwwroot/2014/empty", 0700, true);
         $before = TempFolder::tree($this->wwwroot);
 
-        $removed = (new StaticSite($this->wwwroot))->prune([]);
+        $removed = new StaticSite($this->wwwroot)->prune([]);
 
         $this->assertSame([], $removed);
         $this->assertSame($before, TempFolder::tree($this->wwwroot));
@@ -156,7 +156,7 @@ class MazeStaticSiteTest extends Unit
         mkdir("$this->wwwroot/2012");
         symlink("$this->root/outside/victim", "$this->wwwroot/2012/linked");
 
-        $removed = (new StaticSite($this->wwwroot))->prune([]);
+        $removed = new StaticSite($this->wwwroot)->prune([]);
 
         $this->assertSame([], $removed);
         $this->assertSame('precious', file_get_contents("$this->root/outside/victim/index.html"));
@@ -204,7 +204,7 @@ class MazeStaticSiteTest extends Unit
         $this->put('2011', 'a file where the year folder should be');
 
         try {
-            @(new StaticSite($this->wwwroot))->writeMaze(self::maze(2011, 'a'), 'page');
+            @new StaticSite($this->wwwroot)->writeMaze(self::maze(2011, 'a'), 'page');
             $this->fail('The write went through.');
         } catch (\RuntimeException $e) {
             $this->assertSame('Could not make the folder for /2011/a/', $e->getMessage());

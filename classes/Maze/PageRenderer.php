@@ -11,7 +11,7 @@ namespace Maze;
  * The page is written to a static file and served to everyone, so the
  * templates show nothing about who is looking.
  */
-final class PageRenderer
+final readonly class PageRenderer
 {
     public function __construct(
         private \Config\Settings $config,

@@ -9,19 +9,15 @@ namespace Maze;
  */
 final class Ring
 {
-    /** @var list<Maze> */
-    private array $mazes;
-
     /** @var array<int, int> maze_id => place in the list */
     private array $place = [];
 
     /**
      * @param list<Maze> $mazes in ring order (Queue::inRingOrder())
      */
-    public function __construct(array $mazes)
+    public function __construct(private array $mazes)
     {
-        $this->mazes = $mazes;
-        foreach ($mazes as $index => $maze) {
+        foreach ($this->mazes as $index => $maze) {
             $this->place[$maze->maze_id] = $index;
         }
     }

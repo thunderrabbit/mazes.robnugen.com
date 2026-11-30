@@ -64,7 +64,7 @@ class MazeImporterTest extends Unit
     {
         $before = MazeTables::rows($this->pdo);
         try {
-            (new Importer($this->pdo))->import(self::file($mazes));
+            new Importer($this->pdo)->import(self::file($mazes));
             $this->fail('The file was imported.');
         } catch (EBadMazeFile $e) {
             $this->assertStringContainsString($says, $e->getMessage());
@@ -74,7 +74,7 @@ class MazeImporterTest extends Unit
 
     public function testAddsEveryMazeOnFirstImport(): void
     {
-        $result = (new Importer($this->pdo))->import(self::file([self::maze('a'), self::maze('b')]));
+        $result = new Importer($this->pdo)->import(self::file([self::maze('a'), self::maze('b')]));
 
         $this->assertSame([2, 0, 0], [$result->added, $result->updated, $result->removed]);
         $rows = MazeTables::rows($this->pdo);
@@ -90,10 +90,10 @@ class MazeImporterTest extends Unit
     public function testSecondImportOfSameFileChangesNothing(): void
     {
         $file = self::file([self::maze('a'), self::maze('b')]);
-        (new Importer($this->pdo))->import($file);
+        new Importer($this->pdo)->import($file);
         $before = MazeTables::rows($this->pdo);
 
-        $result = (new Importer($this->pdo))->import($file);
+        $result = new Importer($this->pdo)->import($file);
 
         $this->assertSame([0, 0, 0], [$result->added, $result->updated, $result->removed]);
         $this->assertSame($before, MazeTables::rows($this->pdo));
@@ -101,10 +101,10 @@ class MazeImporterTest extends Unit
 
     public function testChangedWordsUpdateButKeepLastFeatured(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('a'), self::maze('b')]));
+        new Importer($this->pdo)->import(self::file([self::maze('a'), self::maze('b')]));
         $this->pdo->exec("UPDATE mazes SET last_featured_at = '2026-12-01 00:10:00' WHERE slug = 'a'");
 
-        $result = (new Importer($this->pdo))->import(self::file([
+        $result = new Importer($this->pdo)->import(self::file([
             self::maze('a', [
                 'title' => 'New title',
                 'body_html' => '<p>new words</p>',
@@ -132,17 +132,17 @@ class MazeImporterTest extends Unit
         ];
         foreach ($changes as $change) {
             $pdo = MazeTables::sqlite();
-            (new Importer($pdo))->import(self::file([self::maze('a')]));
-            $result = (new Importer($pdo))->import(self::file([self::maze('a', $change)]));
+            new Importer($pdo)->import(self::file([self::maze('a')]));
+            $result = new Importer($pdo)->import(self::file([self::maze('a', $change)]));
             $this->assertSame(1, $result->updated, (string) array_key_first($change));
         }
     }
 
     public function testMazeGoneFromFileIsRemoved(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('a'), self::maze('b'), self::maze('c')]));
+        new Importer($this->pdo)->import(self::file([self::maze('a'), self::maze('b'), self::maze('c')]));
 
-        $result = (new Importer($this->pdo))->import(self::file([self::maze('a'), self::maze('c')]));
+        $result = new Importer($this->pdo)->import(self::file([self::maze('a'), self::maze('c')]));
 
         $this->assertSame([0, 0, 1], [$result->added, $result->updated, $result->removed]);
         $this->assertSame(['a', 'c'], $this->slugs());
@@ -153,7 +153,7 @@ class MazeImporterTest extends Unit
         $absent = self::maze('a');
         unset($absent['last_featured']);
 
-        (new Importer($this->pdo))->import(self::file([$absent, self::maze('b', ['last_featured' => null])]));
+        new Importer($this->pdo)->import(self::file([$absent, self::maze('b', ['last_featured' => null])]));
 
         $rows = MazeTables::rows($this->pdo);
         $this->assertNull($rows[0]['last_featured_at']);
@@ -162,7 +162,7 @@ class MazeImporterTest extends Unit
 
     public function testSameSlugInAnotherYearIsAnotherMaze(): void
     {
-        $result = (new Importer($this->pdo))->import(
+        $result = new Importer($this->pdo)->import(
             self::file([self::maze('a'), self::maze('a', ['year' => 2012])])
         );
 
@@ -171,21 +171,21 @@ class MazeImporterTest extends Unit
 
     public function testTakesTheYearAsNumberOrText(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('a', ['year' => '2012'])]));
+        new Importer($this->pdo)->import(self::file([self::maze('a', ['year' => '2012'])]));
 
         $this->assertSame(2012, MazeTables::rows($this->pdo)[0]['maze_year']);
     }
 
     public function testTakesASlugInJapanese(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('七夕-2015')]));
+        new Importer($this->pdo)->import(self::file([self::maze('七夕-2015')]));
 
         $this->assertSame(['七夕-2015'], $this->slugs());
     }
 
     public function testRefusesSlugWithSlashOrDots(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('kept')]));
+        new Importer($this->pdo)->import(self::file([self::maze('kept')]));
 
         foreach (['../x', 'a/b', '.', '..', '', '-a', 'a b', 'A', 'a.b', "a\n", 'a\\b', 7, null] as $slug) {
             $this->assertRefused([self::maze('ok'), self::maze('x', ['slug' => $slug])], 'Maze 2 has a slug');
@@ -224,7 +224,7 @@ class MazeImporterTest extends Unit
         $before = MazeTables::rows($this->pdo);
         foreach (['{"a": 1}', '"mazes"', '7', 'null', '', '[1, 2'] as $json) {
             try {
-                (new Importer($this->pdo))->import($json);
+                new Importer($this->pdo)->import($json);
                 $this->fail("Imported: $json");
             } catch (EBadMazeFile $e) {
                 $this->assertStringStartsWith('The mazes file', $e->getMessage());
@@ -236,7 +236,7 @@ class MazeImporterTest extends Unit
 
     public function testBadFileLeavesTableAsItWas(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('kept')]));
+        new Importer($this->pdo)->import(self::file([self::maze('kept')]));
 
         $this->assertRefused([self::maze('new'), self::maze('x', ['year' => 'abcd'])], 'Maze 2 has a year');
         $this->assertSame(['kept'], $this->slugs());
@@ -247,7 +247,7 @@ class MazeImporterTest extends Unit
         $json = file_get_contents(dirname(__DIR__, 2) . '/mazes/mazes.json');
         $this->assertIsString($json);
 
-        $result = (new Importer($this->pdo))->import($json);
+        $result = new Importer($this->pdo)->import($json);
 
         $this->assertSame([152, 0, 0], [$result->added, $result->updated, $result->removed]);
         $rows = MazeTables::rows($this->pdo);
@@ -257,7 +257,7 @@ class MazeImporterTest extends Unit
 
     public function testFailedWriteLeavesTableAsItWas(): void
     {
-        (new Importer($this->pdo))->import(self::file([self::maze('kept')]));
+        new Importer($this->pdo)->import(self::file([self::maze('kept')]));
         $before = MazeTables::rows($this->pdo);
         // A write that fails part-way: the first maze is in, the second is refused.
         $this->pdo->exec(
@@ -266,7 +266,7 @@ class MazeImporterTest extends Unit
         );
 
         try {
-            (new Importer($this->pdo))->import(self::file([self::maze('first'), self::maze('second')]));
+            new Importer($this->pdo)->import(self::file([self::maze('first'), self::maze('second')]));
             $this->fail('The import went through.');
         } catch (\PDOException) {
             $this->assertFalse($this->pdo->inTransaction());

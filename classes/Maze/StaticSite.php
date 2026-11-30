@@ -11,7 +11,7 @@ namespace Maze;
  * Every file is written beside its place under another name and then
  * renamed, so a visitor never gets half a page.
  */
-final class StaticSite
+final readonly class StaticSite
 {
     private const string PAGE = 'index.html';
 
