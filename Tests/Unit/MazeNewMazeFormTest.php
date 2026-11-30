@@ -114,6 +114,18 @@ class MazeNewMazeFormTest extends Unit
         $this->assertSame([], self::problems(['slug' => '七夕-2015']));
     }
 
+    public function testSlugMustFitInAFolderName(): void
+    {
+        // A folder name holds 255 bytes. 190 characters are allowed, and a
+        // Japanese character is three bytes.
+        $this->assertSame([], self::problems(['slug' => str_repeat('迷', 85)]));
+        $this->assertSame(
+            ['The slug is too long to be a folder name. Shorten it.'],
+            self::problems(['slug' => str_repeat('迷', 86)]),
+        );
+        $this->assertSame([], self::problems(['slug' => str_repeat('a', 190)]));
+    }
+
     public function testDateMustBeARealDay(): void
     {
         $problem = ['The date must be a real date, as YYYY-MM-DD.'];

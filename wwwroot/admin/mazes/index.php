@@ -48,6 +48,7 @@ $page->set(
     'added',
     is_string($added_id) && ctype_digit($added_id) && strlen($added_id) <= 9 ? $store->find((int) $added_id) : null,
 );
+$page->set('pages_failed', ($_GET['pages'] ?? null) === 'failed');
 $inner = $page->grabTheGoods();
 
 $layout = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);

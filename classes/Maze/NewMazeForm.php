@@ -15,6 +15,9 @@ namespace Maze;
 final readonly class NewMazeForm
 {
     private const int TITLE_MAX = 255;
+
+    /** A slug becomes a folder name, and a file system holds 255 bytes in one. */
+    private const int SLUG_MAX_BYTES = 255;
     private const int SIDE_MAX = 20000;
     private const string IMAGE_NAME_PATTERN = '/\A[a-z0-9_-]*\z/';
     private const array IMAGE_FIELDS = ['image_full', 'image_w1000', 'image_width', 'image_height', 'image_caption'];
@@ -65,6 +68,9 @@ final readonly class NewMazeForm
         }
         if (preg_match(Maze::SLUG_PATTERN, $slug) !== 1) {
             $problems[] = 'The slug must be lower-case letters, digits and hyphens.';
+        } elseif (strlen($slug) > self::SLUG_MAX_BYTES) {
+            // The pattern counts characters, and one in Japanese is three bytes.
+            $problems[] = 'The slug is too long to be a folder name. Shorten it.';
         }
         $day = \DateTimeImmutable::createFromFormat('!Y-m-d', $date, new \DateTimeZone('UTC'));
         if ($day === false || $day->format('Y-m-d') !== $date) {

@@ -138,6 +138,7 @@ class MazeAdminTemplatesTest extends Unit
             'featured_today' => null,
             'result' => null,
             'added' => null,
+            'pages_failed' => false,
         ]);
     }
 
@@ -178,6 +179,21 @@ class MazeAdminTemplatesTest extends Unit
             '<strong>Added</strong> <a href="/2026/new-one/">New &lt;one&gt;</a>.',
             $html,
         );
+    }
+
+    public function testAdminPageSaysWhenAnAddedMazeHasNoPageYet(): void
+    {
+        $added = new Maze(153, 2026, 'new-one', 'New one', '', '2026-11-30 00:00:00', null);
+
+        $html = $this->adminPage(['added' => $added, 'pages_failed' => true]);
+
+        $this->assertStringContainsString(
+            '<strong>Saved</strong> New one, but the maze pages could not be written.'
+            . ' Press Rebuild mazes to try again.',
+            $html,
+        );
+        $this->assertStringNotContainsString('<a href="/2026/new-one/">', $html);
+        $this->assertStringNotContainsString('<strong>Added</strong>', $html);
     }
 
     public function testAdminPageSaysWhatARebuildDid(): void

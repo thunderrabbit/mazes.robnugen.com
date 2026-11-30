@@ -21,6 +21,8 @@
     var FIRST_DATE = '2000-01-01';
     var SIDE_MAX = 20000;
     var SLUG_MAX = 190;
+    // A slug becomes a folder name, which holds 255 bytes.
+    var SLUG_MAX_BYTES = 255;
 
     var form = document.getElementById('maze-form');
     if (!form) {
@@ -49,8 +51,12 @@
 
     function slugOf(text) {
         var made = text.toLowerCase().replace(/[^\p{Ll}\p{Lo}\p{N}]+/gu, '-');
-        made = Array.from(made.replace(/^-+/, '')).slice(0, SLUG_MAX).join('');
-        return made.replace(/-+$/, '');
+        var characters = Array.from(made.replace(/^-+/, '')).slice(0, SLUG_MAX);
+        var encoder = new TextEncoder();
+        while (encoder.encode(characters.join('')).length > SLUG_MAX_BYTES) {
+            characters.pop();
+        }
+        return characters.join('').replace(/-+$/, '');
     }
 
     function imageNameOf(slugText) {

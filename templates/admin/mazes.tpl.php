@@ -6,13 +6,16 @@
  *
  * Reads: $mazes (list<\Maze\Maze>, in the order to list them),
  * $featured_today (?\Maze\Maze), $result (?\Maze\RebuildResult, the press
- * just made) and $added (?\Maze\Maze, the maze the form just saved).
+ * just made), $added (?\Maze\Maze, the maze the form just saved) and
+ * $pages_failed (true if that save could not write the maze pages).
  */
 ?>
 <div class="PagePanel">
     <h2>Mazes</h2>
     <p><a href="/admin/">&larr; Admin</a></p>
-    <?php if ($added !== null): ?>
+    <?php if ($added !== null && $pages_failed): ?>
+        <p><strong>Saved</strong> <?= htmlspecialchars($added->title) ?>, but the maze pages could not be written. Press Rebuild mazes to try again.</p>
+    <?php elseif ($added !== null): ?>
         <p><strong>Added</strong> <a href="<?= htmlspecialchars($added->path()) ?>"><?= htmlspecialchars($added->title) ?></a>.</p>
     <?php endif; ?>
     <?php if ($result !== null): ?>

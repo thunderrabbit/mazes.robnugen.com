@@ -44,8 +44,18 @@ if ($is_post && $form->problems === []) {
             new \Maze\PageRenderer($config, $csrfProtect),
             new \Maze\StaticSite($config->app_path . '/wwwroot'),
         );
-        $rebuild->run();
-        header('Location: /admin/mazes/?added=' . $maze_id, true, 303);
+        // The maze is in the table whatever happens next. If its page cannot be
+        // written (a full disk, a folder that cannot be made), say so on the
+        // maze page, where the Rebuild button is, and not with an error page
+        // that looks as if nothing was saved.
+        $pages = '';
+        try {
+            $rebuild->run();
+        } catch (\RuntimeException $e) {
+            error_log('New maze ' . $maze_id . ' saved, but the rebuild failed: ' . $e->getMessage());
+            $pages = '&pages=failed';
+        }
+        header('Location: /admin/mazes/?added=' . $maze_id . $pages, true, 303);
         exit;
     }
 }
