@@ -26,6 +26,25 @@ strips it, so the file served is always `wwwroot/js/send-as-hex.js`):
 
 How: a copy in the repo. Needs: nothing.
 
+### `wwwroot/js/maze-form.js`
+
+The admin's new-maze form. It fills in the slug from the title and the image
+name from the slug, opens badmin's upload popup
+(`https://badmin.robnugen.com/upload/?return=mazes`), and adds a row to the form
+for each image badmin reports with `postMessage`. A message is used only if it
+came from `https://badmin.robnugen.com`, from the popup this page opened, and
+every address in it is under `https://b.robnugen.com/art/mazes/`. Rows are built
+with DOM calls, never `innerHTML`. `classes/Maze/NewMazeForm.php` checks the
+same values again on Save. It needs no library. Written in plain browser
+JavaScript, so it needs only `Intl.DateTimeFormat` and Unicode property escapes
+in regular expressions.
+
+Loaded at:
+
+- `templates/admin/maze_new.tpl.php:62`: `src="/js/<?= \Version\Site::SEMVER ?>/maze-form.js"`
+
+How: a copy in the repo. Needs: nothing.
+
 ### Inline `<script>` blocks
 
 - `templates/admin/migrate_tables.tpl.php:2`: applies migrations from the admin
@@ -39,3 +58,5 @@ How: a copy in the repo. Needs: nothing.
   in git and is not served; it is a local working folder.
 - `Security\Headers` sets no `script-src`, because of the inline block above.
   Moving that block to a file would allow one.
+- `Security\Headers` must not send `Cross-Origin-Opener-Policy`: the upload
+  popup answers through `window.opener`, which that header cuts.
