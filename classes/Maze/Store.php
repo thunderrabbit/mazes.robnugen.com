@@ -24,9 +24,6 @@ final readonly class Store
      */
     public function add(int $year, string $slug, string $title, string $body_html, string $created_at): ?int
     {
-        if ($this->has($year, $slug)) {
-            return null;
-        }
         try {
             $insert = $this->pdo->prepare(
                 'INSERT INTO mazes (maze_year, slug, title, body_html, created_at)
@@ -40,8 +37,9 @@ final readonly class Store
                 ':created_at' => $created_at,
             ]);
         } catch (\PDOException $e) {
-            // Another request may have added it since has() looked. The table's
-            // unique key refused this one, and asking again says so in any
+            // The table's unique key on year and slug is what refuses a second
+            // maze at an address, also when two requests arrive together.
+            // Asking the table says whether that was the error, in any
             // database's words.
             if ($this->has($year, $slug)) {
                 return null;
@@ -66,12 +64,6 @@ final readonly class Store
         return $this->mazes('SELECT ' . self::COLUMNS . ' FROM mazes ORDER BY created_at DESC, maze_id DESC', []);
     }
 
-    /**
-     * Asks the table each time: another request can add the maze between
-     * two calls, so the first answer does not settle the second.
-     *
-     * @phpstan-impure
-     */
     private function has(int $year, string $slug): bool
     {
         $found = $this->pdo->prepare('SELECT 1 FROM mazes WHERE maze_year = :maze_year AND slug = :slug');

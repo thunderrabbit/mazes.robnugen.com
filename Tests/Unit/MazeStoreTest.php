@@ -66,8 +66,8 @@ class MazeStoreTest extends Unit
 
     public function testAddRefusesWhenAnotherRequestGotThereFirst(): void
     {
-        // The rival row appears after add() has looked and before it writes,
-        // so only the table's unique key can catch it.
+        // The rival row appears just before add() writes, as a second
+        // request's would.
         $pdo = new BeforeInsertPdo(static function (\PDO $pdo): void {
             $pdo->exec(
                 "INSERT INTO mazes (maze_year, slug, title, body_html, created_at)
