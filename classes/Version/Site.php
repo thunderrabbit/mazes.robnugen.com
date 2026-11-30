@@ -14,5 +14,5 @@ namespace Version;
  */
 final class Site
 {
-    public const string SEMVER = '0.21';
+    public const string SEMVER = '0.22';
 }
