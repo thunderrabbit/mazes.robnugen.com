@@ -12,10 +12,10 @@ namespace Maze;
 final class Rebuild
 {
     public function __construct(
-        private Importer $importer,
-        private Queue $queue,
-        private PageRenderer $renderer,
-        private StaticSite $site,
+        private readonly Importer $importer,
+        private readonly Queue $queue,
+        private readonly PageRenderer $renderer,
+        private readonly StaticSite $site,
     ) {
     }
 

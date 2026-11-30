@@ -19,7 +19,7 @@ final class Importer
 {
     private const string TIME_FORMAT = 'Y-m-d H:i:s';
 
-    public function __construct(private \PDO $pdo)
+    public function __construct(private readonly \PDO $pdo)
     {
     }
 

@@ -14,8 +14,8 @@ namespace Maze;
 final class PageRenderer
 {
     public function __construct(
-        private \Config\Settings $config,
-        private \Security\CSRFProtectaroo $csrf,
+        private readonly \Config\Settings $config,
+        private readonly \Security\CSRFProtectaroo $csrf,
     ) {
     }
 

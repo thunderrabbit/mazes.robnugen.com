@@ -25,7 +25,7 @@ final class Queue
 
     private readonly \DateTimeImmutable $now;
 
-    public function __construct(private \PDO $pdo, \DateTimeImmutable $now)
+    public function __construct(private readonly \PDO $pdo, \DateTimeImmutable $now)
     {
         $this->now = $now->setTimezone(new \DateTimeZone('UTC'));
     }

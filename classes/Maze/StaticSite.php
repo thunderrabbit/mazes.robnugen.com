@@ -15,7 +15,7 @@ final class StaticSite
 {
     private const string PAGE = 'index.html';
 
-    public function __construct(private string $wwwroot)
+    public function __construct(private readonly string $wwwroot)
     {
     }
 

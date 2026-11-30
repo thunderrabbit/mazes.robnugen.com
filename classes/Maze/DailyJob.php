@@ -13,7 +13,7 @@ namespace Maze;
  */
 final class DailyJob
 {
-    public function __construct(private Queue $queue, private StaticSite $site)
+    public function __construct(private readonly Queue $queue, private readonly StaticSite $site)
     {
     }
 
