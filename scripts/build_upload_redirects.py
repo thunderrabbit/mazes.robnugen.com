@@ -24,7 +24,8 @@ IMAGE_HOST = "https://b.robnugen.com/art/mazes"
 
 # Rob, 29 Nov 2026: three posts linked a file that is gone from WordPress or
 # was renamed. The old address goes to the image he named for that post.
-# The same table is in scripts/clean_posts.py.
+# The same table was in scripts/clean_posts.py, which made the mazes file and
+# went with it on 30 Nov 2026.
 CONFIRMED_SUBSTITUTIONS = {
     "2014/06/www.mazes.robnugen.com-tighter-curves.png": 101,
     "2011/08/arrowed_triangles.png": 37,
