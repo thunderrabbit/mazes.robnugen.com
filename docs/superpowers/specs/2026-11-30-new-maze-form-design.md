@@ -6,44 +6,52 @@ with the badmin.robnugen.com Claude (jikan messages 2997 to 3001).
 Lines marked **(Rob)** are his decisions. Lines marked **(call)** are
 drMazey's, for him to overturn.
 
+Rob approved this on 30 Nov 2026 with three changes, all folded in below:
+the table is the only copy of the mazes and `mazes/mazes.json` goes, the
+152 mazes become an automatic migration, and the form makes new mazes
+only. Editing waits for mg issue 917.
+
 ## Intent
 
 Rob wants to add a maze to mazes.robnugen.com from a browser: type the
 title and description, upload the image, save, and the maze is live.
-Today a new maze means hand-editing `mazes/mazes.json` on Lemur 13,
+Before this a new maze meant hand-editing `mazes/mazes.json` on Lemur 13,
 getting the image onto b.robnugen.com by hand, committing, deploying and
 pressing "Rebuild mazes".
 
 ## Goals
 
-- **(Rob)** A "New maze" form in this site's admin that writes the
-  `mazes` table directly. No commit and no deploy to publish a maze.
-- **(Rob)** The same form edits any existing maze.
+- **(Rob)** The `mazes` table is the truth. Nothing else holds the mazes.
+- **(Rob)** A "New maze" form in this site's admin that writes the table
+  directly. No commit and no deploy to publish a maze.
 - **(Rob)** An "Upload image" button that sends the image to
   b.robnugen.com through badmin, in a popup, the way Quick's Upload
   button does.
+- **(Rob)** The 152 existing mazes are a low-numbered migration, applied
+  automatically, for the remote case of installing the site somewhere new.
 - The maze's page, its neighbours' pages and (when it applies) the top
   page are right as soon as Save returns.
-- The table can be downloaded as `mazes.json`, so git still holds a copy.
 
 ## Non-goals
 
-- The badmin half. The badmin Claude writes that up for Rob separately.
+- The badmin half. The badmin Claude wrote that up for Rob separately.
   This document only fixes the contract between the two.
-- Markdown. Maze text stays HTML in the table. mg issue 917 converts it
-  later.
+- **(Rob)** Editing a maze. That comes with mg issue 917: a web interface
+  that edits Markdown and writes static HTML. Until then a saved maze is
+  corrected in phpMyAdmin, followed by "Rebuild mazes".
 - Deleting a maze from the admin. There has been no need yet.
 - Drafts, previews, scheduling. Save publishes.
-- Changing a maze's address after it exists.
+- **(call)** An export of the table. It existed in the first draft only
+  to refresh `mazes.json`. The database's own backups are the backup.
 
 ## Anti-goals
 
-- A press of "Rebuild mazes" must never undo something Rob did in the
-  form. Today it would: see "The mazes file stops being the truth".
 - Nothing the form does may change a git-tracked file on the server. A
   dirty checkout blocks the next deploy.
 - The page must not build HTML out of anything another window sent it
   without checking it. See "The message from badmin".
+- Deploying this must not change one row of the live table, which already
+  holds the 152 mazes.
 
 ## Constraints
 
@@ -63,6 +71,9 @@ pressing "Rebuild mazes".
   URLs across. No API key, no shared folder.
 - Only an admin reaches any of this (`isLoggedIn() && isAdmin()`, as
   `/admin/mazes/` does today).
+- `Database\Base::executeMultipleSQL()` splits a migration file on every
+  semicolon, comments included. Maze text is full of them, so the seed
+  migration writes each title and body as a hex literal.
 - The form posts its fields as they are, with no hex transport like the
   password fields have. DreamHost's firewall refuses some POSTs by their
   content, so this was checked on 30 Nov 2026: the title and body of each
@@ -75,47 +86,61 @@ pressing "Rebuild mazes".
 
 ## Approaches
 
-Where Save puts the record. The badmin Claude raised it, Rob chose.
+Where the mazes live. The badmin Claude raised it, Rob chose.
 
-- **(a) The form writes the `mazes` table. (Rob's choice.)** A maze can be
-  added from anywhere. Costs: the table, not the file, is now the truth,
-  so the database is the only copy of a new maze until an export is
-  committed, and "Rebuild mazes" has to stop overwriting the table from
-  the file.
+- **(a) The `mazes` table, and nothing else. (Rob's choice.)** A maze can
+  be added from anywhere. The JSON file was a second copy of the same
+  data and is removed with the code that read it.
 - **(b) The form only shows the finished JSON record** for Rob to paste
-  into `mazes/mazes.json`, commit, deploy and Rebuild. Nothing new on the
-  server and git stays the truth, but every maze needs Rob at Lemur 13.
-  Rejected: it defeats having a form.
+  into `mazes/mazes.json`, commit, deploy and Rebuild. Rejected: it
+  defeats having a form.
 - **The form appends to `mazes/mazes.json` on the server.** Rejected
   before it reached Rob: it dirties the server's checkout.
+- **Keep the file as a seed that fills an empty table.** drMazey's
+  suggestion, rejected by Rob: that is a migration's job.
 
-New only, or new and edit: **(Rob) new and edit.** With new only, a typo
-in a form-made maze could be fixed only by export, edit, deploy, rebuild.
+## The mazes file goes
 
-## The mazes file stops being the truth
+- `mazes/mazes.json`, `mazes/word_changes.tsv`, `Maze\Importer`,
+  `Maze\ImportResult`, `Maze\EBadMazeFile` and their tests are removed.
+  **(call)** So are `scripts/clean_posts.py` and its test: their only
+  output was that file. All of it stays in git history.
+- **(Rob)** The Docker try-out (`docker/`, `docker-compose.yml`) is
+  removed. It existed to look at the site while WordPress still had the
+  domain.
+- "Rebuild mazes" stays, and reads only the table: it writes every maze's
+  page with its neighbours, removes the pages of mazes that are gone and
+  refreshes the top page. It is what Rob presses after a template change
+  or a correction made in phpMyAdmin. `RebuildResult` loses its import
+  counts.
 
-Today `Maze\Importer` makes the table match `mazes/mazes.json`: adds,
-updates, and deletes what the file lacks. Once the form writes the table,
-both the delete and the update are wrong. The delete would remove a
-form-made maze. The update would put back the file's older text over an
-edit made in the form.
+### The seed migration
 
-**(call)** So the importer becomes a seed: it adds every maze in the file
-that the table does not have (by year and slug) and leaves every existing
-row alone. Nothing is updated and nothing is removed. This is narrower
-than what Rob was told in conversation ("add and update only"); it is the
-first thing for him to check.
+**(call)** A new folder `db_schemas/01_mazes/` with two files, applied in
+this order because files in a folder run alphabetically:
 
-What follows from that:
+- `create_mazes_1_table.sql`: the table as `03_mazes/create_mazes.sql`
+  made it, but `CREATE TABLE IF NOT EXISTS`.
+- `create_mazes_2_seed.sql`: one `INSERT IGNORE` per maze, 152 of them,
+  generated once from `mazes/mazes.json` before that file is removed.
+  Title and body are hex literals. Year, slug and the two times are
+  written plainly, which the slug pattern makes safe.
 
-- `mazes/mazes.json` is the seed of a new install and a backup. On an
-  empty table "Rebuild mazes" still loads all of it.
-- To change a maze, use the form. Editing the file on Lemur 13 no longer
-  reaches a maze the table already has.
-- `ImportResult` loses what no longer happens (`updated`, `removed`), and
-  the admin page's "Rebuilt." line and small print say what the button now
-  does.
-- The whole-file validation and the single transaction stay.
+`db_schemas/03_mazes/` is removed. The table has to exist before the seed
+runs, and only the `00` and `01` prefixes are applied without an admin.
+
+What happens where:
+
+- **A new install:** both files run on the first request, with the other
+  `01` schemas. The site has its 152 mazes before anyone logs in.
+- **The live site:** both files show as unapplied on the first request
+  after the deploy and are applied then. The table exists, so the first
+  does nothing. All 152 mazes exist, and the table's unique key on year
+  and slug makes every `INSERT IGNORE` do nothing. No row changes. The
+  old `03_mazes/create_mazes.sql` row in `applied_DB_versions` is left.
+- The seed is checked against a throwaway MySQL 8.0 before it is
+  committed: on an empty table it gives the same 152 rows the file held,
+  and on a full table it changes nothing.
 
 ## What gets built
 
@@ -124,70 +149,44 @@ What follows from that:
 Keeps the count, today's maze and the "Rebuild mazes" button. Gains:
 
 - a **New maze** link;
-- an **Export mazes.json** link;
-- a list of every maze, newest `created_at` first: date, title linked to
-  its public page, and an **Edit** link.
+- a list of every maze, newest `created_at` first: date and title, the
+  title linked to its public page.
 
-### 2. The form, `/admin/mazes/edit.php`
-
-One page for both. Without `maze_id` it is a new maze; with
-`?maze_id=N` it edits that one (404 for an id that does not exist).
-
-Fields for a new maze:
+### 2. The form, `/admin/mazes/new.php`
 
 | Field | Notes |
 |---|---|
 | Title | required, at most 255 characters |
-| Slug | required, must match `Maze::SLUG_PATTERN`. **(call)** Filled in from the title by the script while Rob has not typed in it (lower-case, runs of anything but letters and digits become one hyphen); he can overwrite it. |
+| Slug | required, must match `Maze::SLUG_PATTERN`. **(call)** Filled in from the title by the script while Rob has not typed in it (lower-case, runs of anything but letters and digits become one hyphen). He can overwrite it. |
 | Date | required, a real date, `YYYY-MM-DD`, defaults to today. Its year must match `Maze::YEAR_PATTERN` and is the address year. |
-| Image name | ASCII only (`a-z`, `0-9`, `_`, `-`). Not stored: it is only what the popup is given. **(call)** Suggested from the slug with hyphens turned to underscores when the slug is ASCII, empty otherwise. Rob's standing rule is that he picks every image name; this is a suggestion he edits here or in badmin, and badmin adds the date in front. |
+| Image name | ASCII only (`a-z`, `0-9`, `_`, `-`). Not stored: it is only what the popup is given. **(call)** Suggested from the slug with hyphens turned to underscores when the slug is ASCII, empty otherwise. Rob's standing rule is that he picks every image name. This is a suggestion he edits here or in badmin, and badmin adds the date in front. |
 | Description | plain text. A blank line starts a new paragraph. |
 | Images | none or more, each added by the Upload button. Per image: a small preview, one **caption** box, a Remove button. |
 
 **(call)** A new maze's `created_at` is the date with the time
-`00:00:00`. The site shows only the day. On an edit, if the day is
-unchanged the stored `created_at` is kept exactly, time and all: the 152
-WordPress mazes carry real times, and fixing a typo must not reset them
-or reorder the export. If the day changes, the new day gets `00:00:00`.
+`00:00:00`. The site shows only the day.
 
-**(call)** A maze can be saved with no image. Nothing stops Rob adding
-one by editing.
+**(call)** A maze can be saved with no image.
 
-Editing differs in three ways:
-
-- **Slug and year are shown, not editable.** They are the address. The
-  date can change, but only within the same year; another year is refused
-  with a message.
-- **The description box is replaced by a Body box holding the stored
-  HTML.** This is true of every maze, including one made in the form
-  yesterday: once saved it is HTML, and nothing turns HTML back into the
-  plain text it came from. **(call)** That is worse than "plain text for
-  new mazes" sounds, and it is exactly what issue 917 (Markdown) fixes.
-- **Upload still works.** Images uploaded during an edit are appended to
-  the body as new figures on Save. Existing figures are changed or removed
-  by editing the HTML.
-
-The body is printed unescaped on the public page, as it is today for
-text from `mazes.json`. That is acceptable because only an admin can
-write it. The form itself always escapes it into the textarea.
+The body is printed unescaped on the public page, as it always has been.
+That is acceptable because only an admin can write it, and the form
+builds it from escaped text and checked URLs.
 
 On Save (POST, CSRF already checked by `prepend.php`):
 
 - Everything is validated on the server, whatever the script did. Any
   problem redisplays the form with what was typed and every problem
   listed. Nothing is written.
-- A new maze whose year and slug already exist is refused.
-- A new maze is inserted with `last_featured_at` NULL, so it is the next
+- A maze whose year and slug already exist is refused.
+- The maze is inserted with `last_featured_at` NULL, so it is the next
   maze the daily pick features.
-- An edit updates title, body and `created_at` only. It never touches
-  `last_featured_at`.
-- Then every maze page is written again with its neighbours and the top
-  page refreshed: the part of `Maze\Rebuild::run()` after the import,
-  pulled out so both use it. All pages, not just three, because that code
-  exists, is tested, and 153 small files take no noticeable time.
+- Then `Maze\Rebuild::run()`: every maze page is written again with its
+  neighbours and the top page refreshed. All pages, not just three,
+  because that code exists, is tested, and 153 small files take no
+  noticeable time.
 - Then a redirect (303) to `/admin/mazes/` with a line naming the maze
   and linking its page. **(call)** The line is carried in the query
-  string as the maze's id, and the page looks the maze up; no session
+  string as the maze's id, and the page looks the maze up. No session
   flash.
 
 ### 3. From what was typed to `body_html`
@@ -208,7 +207,6 @@ A small class with no database in it:
   the alt text and the caption. An empty caption gives the maze's title
   as alt and no `<figcaption>`, which is what `scripts/clean_posts.py`
   did for images with no alt.
-- For an edit: the Body as typed, then the new figures.
 - Pieces are joined with a newline and the body ends with one, as the
   existing bodies do.
 
@@ -244,7 +242,7 @@ What badmin built (jikan 3002, its branch `maze-uploads`, not deployed on
 - `date` must be a real date from 2000-01-01 to tomorrow in Tokyo.
   Anything else is dropped silently and the image is filed under today's
   year. So the form refuses to open the popup with a date outside that
-  range. A maze dated further ahead than tomorrow can still be saved; it
+  range. A maze dated further ahead than tomorrow can still be saved. It
   just cannot have its image uploaded from the form that day.
 - In this mode the popup always saves under `art/mazes/<yyyy>/`.
 - The file name badmin stores holds only `a-z`, `0-9`, `_` and `-`
@@ -257,8 +255,8 @@ What badmin built (jikan 3002, its branch `maze-uploads`, not deployed on
 
 **(call)** How the Upload button gets checked: by hand, on the live site,
 once both halves are deployed. badmin posts only to
-`https://mazes.robnugen.com`, so the local Docker try-out can never
-receive the message, and no stub popup is built to pretend. Until badmin
+`https://mazes.robnugen.com`, so nothing local can receive the message,
+and no stub popup is built to pretend. Until badmin
 is deployed the form works for everything except Upload. The plan ends
 with that check, done with Rob.
 
@@ -296,58 +294,40 @@ The script lives in `wwwroot/js/maze-form.js`, is loaded only by the form
 page, and is added to `JS_LIBRARIES.md`. The origins are constants at the
 top of the file.
 
-### 5. Export, `/admin/mazes/export.php`
-
-A GET that only reads. It sends the whole table as a download named
-`mazes.json`, in the file's own format: a list ordered by `created_at`
-then `maze_id`, each record `year`, `slug`, `title`, `created`,
-`last_featured`, `body_html` in that order, two-space indent, UTF-8
-written as itself, slashes not escaped. The aim is that importing today's
-`mazes/mazes.json` into an empty table and exporting gives the same bytes
-back, so a diff in git shows only real changes. **(call)**
-`last_featured` is exported as the table has it, so a restore keeps the
-featuring order; that does mean those lines change in every export.
-
-drMazey commits the export from Lemur 13 when Rob hands it over. Nothing
-automatic.
-
 ## Where the code goes
 
 Left to the builder, with these fixed points:
 
 - New classes go in `classes/Maze/`, one per file. Expect roughly: one
-  that reads and writes single mazes in the table, one that validates the
-  posted form into either a list of problems or clean values, one that
-  builds `body_html`, one that exports, and the page-writing half of
-  `Rebuild` on its own.
+  that reads and adds mazes in the table, one that validates the posted
+  form into either a list of problems or clean values, and one that
+  builds `body_html`.
 - Entry scripts in `wwwroot/admin/mazes/` stay thin: check admin, call
   classes, hand a template its variables.
 - Templates in `templates/admin/`. Every form carries `$csrf->field()`.
-- SQL stays portable so the unit suite can run it on in-memory SQLite, as
-  `MazeImporterTest` and `MazeQueueTest` do with `Tests/Unit/MazeTables.php`.
-- Unit tests for every class. The existing importer and rebuild tests
-  change with the importer's new meaning. No test for the browser script;
-  the server-side checks are what is tested.
+- SQL in classes stays portable so the unit suite can run it on in-memory
+  SQLite, as `MazeQueueTest` does with `Tests/Unit/MazeTables.php`.
+- Unit tests for every class, and one that reads the seed migration and
+  checks it has 152 statements, no semicolon inside any of them, and
+  years and slugs that fit `Maze`'s patterns. No test for the browser
+  script. The server-side checks are what is tested.
 
 ## Documents to bring up to date
 
-- `docs/superpowers/specs/2026-11-29-maze-site-design.md`: its "the file
-  is the truth" passages and "Where it stands".
-- `db_schemas/03_mazes/create_mazes.sql`: its opening comment says the
-  table is "kept in step with mazes/mazes.json". Correct the comment in
-  place. An applied migration is tracked by its path, not its text, so
-  changing a comment never re-runs it. Keep semicolons out of the comment.
-- `JS_LIBRARIES.md`, `docker/README.md` if the try-out steps change.
+- `docs/superpowers/specs/2026-11-29-maze-site-design.md`: a note at its
+  top that the file, the importer and the Docker try-out are gone, and
+  its "Where it stands".
+- `README.md` and `CLAUDE.md` wherever they mention the mazes file, the
+  `03_mazes` migration or the try-out.
+- `JS_LIBRARIES.md`.
 
 ## Open, for Rob
 
-1. The importer adds only (see "The mazes file stops being the truth").
-2. Editing shows HTML for every maze until issue 917.
-3. Not part of this build, but raised on 30 Nov: the job that changes the
-   top page already changes it once per UTC day. Cron wakes it every hour
-   only because DreamHost's cron keeps US Pacific time with daylight
-   saving, so no fixed hour is always just after midnight UTC. Rob has
-   said it is meant to be a daily job. Either the cron line becomes one
-   run a day (the top page then changes some hours after UTC midnight,
-   which hour shifting with daylight saving), or the hourly wake-up stays
-   and only its name is misleading.
+Not part of this build, but raised on 30 Nov: the job that changes the
+top page already changes it once per UTC day. Cron wakes it every hour
+only because DreamHost's cron keeps US Pacific time with daylight
+saving, so no fixed hour is always just after midnight UTC. Rob has
+said it is meant to be a daily job. Either the cron line becomes one
+run a day (the top page then changes some hours after UTC midnight,
+which hour shifting with daylight saving), or the hourly wake-up stays
+and only its name is misleading.
