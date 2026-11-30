@@ -251,6 +251,30 @@ This leverages DreamHost's consistent `/home/username/domain.com/` path structur
 - Each **file** is tracked separately in `applied_DB_versions` as `<dir>/<filename>`. Renaming
   an already-applied file re-runs it, because that path string is the key.
 
+## Mazes
+
+This clone is the maze site (the sections above are the template's). Designs:
+`docs/superpowers/specs/2026-11-29-maze-site-design.md` and
+`2026-11-30-new-maze-form-design.md`.
+
+- **The `mazes` table is the only copy of the mazes** (Rob, 30 Nov 2026). There is
+  no mazes file and nothing imports one. Don't add either.
+- `db_schemas/01_mazes/` makes the table and seeds the 152 mazes from WordPress,
+  automatically, for a new install. The seed is `INSERT IGNORE` with titles and
+  bodies as hex literals, because a migration is split on every semicolon. It is
+  not where a maze is changed.
+- Every maze page is a static file, `wwwroot/<year>/<slug>/index.html`, written by
+  `Maze\Rebuild` from the table: on the admin's "Rebuild mazes" button and on every
+  Save of `/admin/mazes/new.php`. The top page is a copy of today's maze
+  (`Maze\Queue`, `scripts/feature_today.php` from cron).
+- `body_html` is printed unescaped. Only `Maze\BodyHtml` builds it for a new maze,
+  from escaped text and from image addresses held to `Maze\MazeImage::URL_PATTERN`.
+- Images are uploaded through a badmin popup that answers with `postMessage`
+  (`wwwroot/js/maze-form.js`). `Security\Headers` must not send
+  `Cross-Origin-Opener-Policy`, which would cut `window.opener`.
+- No edit form yet: mg issue 917 (Markdown). Until then a saved maze is corrected
+  in phpMyAdmin, then "Rebuild mazes".
+
 ## Cache-busting assets
 
 DreamHost caches `.css`/`.js` for 30 days, so asset URLs carry a semver path segment

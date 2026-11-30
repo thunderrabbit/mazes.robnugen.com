@@ -331,3 +331,57 @@ said it is meant to be a daily job. Either the cron line becomes one
 run a day (the top page then changes some hours after UTC midnight,
 which hour shifting with daylight saving), or the hourly wake-up stays
 and only its name is misleading.
+
+## Where it stands (30 Nov 2026)
+
+Built on branch `add-new-mazes`, inside the bubble opened by "BEGIN allow
+adding mazes via badmin". Not pushed, not deployed, bubble open. The unit
+suite, phpcs and PHPStan pass. Plan: `docs/superpowers/plans/2026-11-30-new-maze-form.md`.
+
+What exists:
+
+- `db_schemas/01_mazes/`: the table and the 152 mazes. `03_mazes/` is gone.
+- `Maze\Rebuild` reads only the table. The importer, `mazes/`,
+  `scripts/clean_posts.py` and the Docker try-out are removed.
+- `Maze\Store`, `Maze\MazeImage`, `Maze\BodyHtml`, `Maze\NewMazeForm`.
+- `/admin/mazes/new.php` with `templates/admin/maze_new.tpl.php` and
+  `wwwroot/js/maze-form.js`. `/admin/mazes/` links it and lists every maze.
+
+What was checked, and how:
+
+- The seed, on a throwaway MySQL 8.0: an empty table gets the same 152
+  rows `mazes.json` held, every column, byte for byte.
+- The whole site once in a throwaway copy of the old try-out, kept outside
+  the repo: a new install applies both `01_mazes` files on its first
+  request, and Save adds the row, writes the page and its neighbours, and
+  refuses a duplicate and a bad post with what was typed still shown.
+- **What the deploy does to the live table:** that copy was put in the
+  live site's state (table full, the two `01_mazes` files unapplied). The
+  next request applied both and the table's checksum did not change. One
+  side effect: MySQL still hands each ignored insert an id, so the next
+  maze's `maze_id` is about 152 higher than the last. Nothing reads the
+  gap.
+- The script, in node against a stand-in page: the slug and image name
+  rules, every refusal of the Upload button, and every check on a message.
+
+Not checked, and why:
+
+- **The Upload button with the real badmin.** badmin's half (its branch
+  `maze-uploads`) is not deployed, and it posts only to
+  `https://mazes.robnugen.com`. This is the check to do with Rob on the
+  live site once both are deployed. Until then the form saves mazes
+  without images.
+- The script in a real browser. The copy's certificate was self-signed
+  and the browser tool refuses those.
+
+Calls made while building, beyond those above:
+
+- `Maze\Store::add()` lets the table's unique key refuse a duplicate and
+  then asks the table whether that was the error, so it works the same in
+  MySQL and SQLite and two saves at once cannot both win.
+- A new form's date is today in UTC from the server, and the script
+  changes it to today where the browser is. UTC is still yesterday in
+  Adelaide until 10:30.
+- A maze needs a description or an image. A post with neither is refused.
+- Text that is not valid UTF-8 reads as empty.
+- A form that failed is answered with status 422.
