@@ -63,6 +63,15 @@ pressing "Rebuild mazes".
   URLs across. No API key, no shared folder.
 - Only an admin reaches any of this (`isLoggedIn() && isAdmin()`, as
   `/admin/mazes/` does today).
+- The form posts its fields as they are, with no hex transport like the
+  password fields have. DreamHost's firewall refuses some POSTs by their
+  content, so this was checked on 30 Nov 2026: the title and body of each
+  of the 152 mazes were posted to the live `/admin/mazes/` without a
+  token, and all 152 got the site's own "Request rejected" answer, which
+  means the firewall let every one through to PHP. **(call)** If a later
+  maze's text is refused, Save fails with the firewall's page and nothing
+  is written; reword it, and build a hex transport only if that keeps
+  happening.
 
 ## Approaches
 
@@ -238,6 +247,11 @@ What badmin built (jikan 3002, its branch `maze-uploads`, not deployed on
   range. A maze dated further ahead than tomorrow can still be saved; it
   just cannot have its image uploaded from the form that day.
 - In this mode the popup always saves under `art/mazes/<yyyy>/`.
+- The file name badmin stores holds only `a-z`, `0-9`, `_` and `-`
+  (jikan 3000: its `ImageName` turns every run of anything else, a space
+  included, into one `_`), then one dot and the image's real type
+  (`.jpeg`, `.png`). So every URL it sends fits the pattern Save checks
+  below, whatever Rob types in the popup's name box.
 - A logged-out popup goes through badmin's login and comes back with
   `return`, `name` and `date` intact.
 
@@ -257,6 +271,11 @@ The listener ignores a message unless all of these hold:
 - `images` is a list, and in every entry `full`, `w1000` and `thumb` are
   strings starting with `https://b.robnugen.com/art/mazes/` and `width`
   and `height` are positive whole numbers.
+
+**(call)** `full` and `w1000` are also held to the same pattern Save uses
+(below) as they arrive. An image Save would refuse is then named in a
+line on the form at once, and no row is added for it, so Rob never fills
+in a caption for an image that cannot be saved.
 
 For each image it adds a row to the form built with DOM calls (never
 `innerHTML`): the thumbnail, the caption box, a Remove button, and hidden
