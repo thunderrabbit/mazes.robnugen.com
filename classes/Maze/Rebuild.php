@@ -9,13 +9,13 @@ namespace Maze;
  * the mazes file, write every maze's page with its neighbours, remove the
  * pages of mazes that are gone, and put today's maze on the top page.
  */
-final class Rebuild
+final readonly class Rebuild
 {
     public function __construct(
-        private readonly Importer $importer,
-        private readonly Queue $queue,
-        private readonly PageRenderer $renderer,
-        private readonly StaticSite $site,
+        private Importer $importer,
+        private Queue $queue,
+        private PageRenderer $renderer,
+        private StaticSite $site,
     ) {
     }
 

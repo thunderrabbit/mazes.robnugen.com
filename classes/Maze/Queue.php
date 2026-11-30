@@ -17,15 +17,15 @@ namespace Maze;
  * so a second run that day, or a rebuild, changes nothing, and a day with
  * no run skips no maze.
  */
-final class Queue
+final readonly class Queue
 {
     private const string TIME_FORMAT = 'Y-m-d H:i:s';
 
     private const string COLUMNS = 'maze_id, maze_year, slug, title, body_html, created_at, last_featured_at';
 
-    private readonly \DateTimeImmutable $now;
+    private \DateTimeImmutable $now;
 
-    public function __construct(private readonly \PDO $pdo, \DateTimeImmutable $now)
+    public function __construct(private \PDO $pdo, \DateTimeImmutable $now)
     {
         $this->now = $now->setTimezone(new \DateTimeZone('UTC'));
     }

@@ -11,9 +11,9 @@ namespace Maze;
  * keeps US Pacific time with daylight saving, so no single hour is always
  * just after midnight UTC.
  */
-final class DailyJob
+final readonly class DailyJob
 {
-    public function __construct(private readonly Queue $queue, private readonly StaticSite $site)
+    public function __construct(private Queue $queue, private StaticSite $site)
     {
     }
 
