@@ -13,6 +13,15 @@ final class MazeTables
     public static function sqlite(): \PDO
     {
         $pdo = new \PDO('sqlite::memory:');
+        self::createIn($pdo);
+        return $pdo;
+    }
+
+    /**
+     * Makes the table in a connection the test built itself.
+     */
+    public static function createIn(\PDO $pdo): void
+    {
         $pdo->setAttribute(\PDO::ATTR_ERRMODE, \PDO::ERRMODE_EXCEPTION);
         $pdo->exec(
             "CREATE TABLE mazes (
@@ -26,7 +35,6 @@ final class MazeTables
                 UNIQUE (maze_year, slug)
             )"
         );
-        return $pdo;
     }
 
     /**
