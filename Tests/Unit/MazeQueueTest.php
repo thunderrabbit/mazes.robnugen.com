@@ -51,7 +51,7 @@ class MazeQueueTest extends Unit
      */
     private function ringAt(string $when): array
     {
-        return array_map(static fn($maze): string => $maze->slug, $this->at($when)->inRingOrder());
+        return array_map(static fn(\Maze\Maze $maze): string => $maze->slug, $this->at($when)->inRingOrder());
     }
 
     /**
