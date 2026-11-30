@@ -38,9 +38,16 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
 $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
 $page->setTemplate('admin/mazes.tpl.php');
 // Looking at this page features nothing: featuredToday() only reads.
-$page->set('maze_count', count($queue->inRingOrder()));
+$store = new \Maze\Store($mla_database);
+$page->set('mazes', $store->newestFirst());
 $page->set('featured_today', $queue->featuredToday());
 $page->set('result', $result);
+// The new-maze form sends its admin back here with the id of what it saved.
+$added_id = $_GET['added'] ?? null;
+$page->set(
+    'added',
+    is_string($added_id) && ctype_digit($added_id) && strlen($added_id) <= 9 ? $store->find((int) $added_id) : null,
+);
 $inner = $page->grabTheGoods();
 
 $layout = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);

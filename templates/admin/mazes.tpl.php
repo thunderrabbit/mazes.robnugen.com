@@ -1,15 +1,20 @@
 <?php
 /**
- * The admin's maze page: how many mazes there are, which is today's, and the
- * button that writes every maze's page again from the table.
+ * The admin's maze page: the link to the new-maze form, how many mazes
+ * there are, which is today's, the button that writes every maze's page
+ * again from the table, and every maze.
  *
- * Reads: $maze_count, $featured_today (?\Maze\Maze) and $result
- * (?\Maze\RebuildResult, the press just made).
+ * Reads: $mazes (list<\Maze\Maze>, in the order to list them),
+ * $featured_today (?\Maze\Maze), $result (?\Maze\RebuildResult, the press
+ * just made) and $added (?\Maze\Maze, the maze the form just saved).
  */
 ?>
 <div class="PagePanel">
     <h2>Mazes</h2>
     <p><a href="/admin/">&larr; Admin</a></p>
+    <?php if ($added !== null): ?>
+        <p><strong>Added</strong> <a href="<?= htmlspecialchars($added->path()) ?>"><?= htmlspecialchars($added->title) ?></a>.</p>
+    <?php endif; ?>
     <?php if ($result !== null): ?>
         <p><strong>Rebuilt.</strong>
             <?= (int) $result->pages_written ?> pages written,
@@ -18,7 +23,8 @@
                 The top page was left as it was.
             <?php endif; ?></p>
     <?php endif; ?>
-    <p><?= (int) $maze_count ?> mazes in the table.
+    <p><a href="/admin/mazes/new.php">New maze</a></p>
+    <p><?= count($mazes) ?> mazes in the table.
         <?php if ($featured_today !== null): ?>
             Today's is <a href="<?= htmlspecialchars($featured_today->path()) ?>"><?= htmlspecialchars($featured_today->title) ?></a>.
         <?php else: ?>
@@ -30,4 +36,17 @@
     </form>
     <p><small>Writes every maze's page from the table, removes the pages of mazes that are gone and
         refreshes the top page. It never changes when a maze was last featured.</small></p>
+<?php if ($mazes !== []): ?>
+    <table class="MazeList">
+        <thead><tr><th>Date</th><th>Maze</th></tr></thead>
+        <tbody>
+<?php foreach ($mazes as $maze): ?>
+            <tr>
+                <td><?= htmlspecialchars(substr($maze->created_at, 0, 10)) ?></td>
+                <td><a href="<?= htmlspecialchars($maze->path()) ?>"><?= htmlspecialchars($maze->title) ?></a></td>
+            </tr>
+<?php endforeach; ?>
+        </tbody>
+    </table>
+<?php endif; ?>
 </div>
