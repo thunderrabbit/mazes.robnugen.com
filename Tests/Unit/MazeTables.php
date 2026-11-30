@@ -6,7 +6,7 @@ namespace Tests\Unit;
 
 /**
  * An in-memory SQLite holding the `mazes` table, for the Maze\ tests.
- * The columns are db_schemas/03_mazes/create_mazes.sql in SQLite's words.
+ * The columns are db_schemas/01_mazes/create_mazes_1_table.sql in SQLite's words.
  */
 final class MazeTables
 {

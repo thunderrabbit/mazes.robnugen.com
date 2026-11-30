@@ -3,18 +3,13 @@
  * The admin's maze page: how many mazes there are, which is today's, and the
  * button that rebuilds them from mazes/mazes.json.
  *
- * Reads: $table_missing (the 03_mazes migration is not applied yet),
- * $maze_count, $featured_today (?\Maze\Maze), $result (?\Maze\RebuildResult,
+ * Reads: $maze_count, $featured_today (?\Maze\Maze), $result (?\Maze\RebuildResult,
  * the press just made) and $refused (why that press did nothing, or '').
  */
 ?>
 <div class="PagePanel">
     <h2>Mazes</h2>
     <p><a href="/admin/">&larr; Admin</a></p>
-<?php if ($table_missing): ?>
-    <p><strong>Apply the 03_mazes migration first</strong>:
-        <a href="/admin/migrate_tables.php">pending migrations</a>.</p>
-<?php else: ?>
     <?php if ($refused !== ''): ?>
         <p><strong>Nothing was changed.</strong> <?= htmlspecialchars($refused) ?></p>
     <?php endif; ?>
@@ -41,5 +36,4 @@
     </form>
     <p><small>Reads <code>mazes/mazes.json</code>, makes the table match it, writes every maze's page and
         refreshes the top page. It never changes when a maze was last featured.</small></p>
-<?php endif; ?>
 </div>
