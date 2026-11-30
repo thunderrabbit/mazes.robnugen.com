@@ -5,28 +5,24 @@ declare(strict_types=1);
 namespace Maze;
 
 /**
- * Everything the admin's "Rebuild mazes" button does: make the table match
- * the mazes file, write every maze's page with its neighbours, remove the
- * pages of mazes that are gone, and put today's maze on the top page.
+ * Makes the maze pages match the `mazes` table: write every maze's page
+ * with its neighbours, remove the pages of mazes that are gone, and put
+ * today's maze on the top page.
+ *
+ * The admin's "Rebuild mazes" button runs it, and so does saving a new
+ * maze. It reads nothing but the table.
  */
 final readonly class Rebuild
 {
     public function __construct(
-        private Importer $importer,
         private Queue $queue,
         private PageRenderer $renderer,
         private StaticSite $site,
     ) {
     }
 
-    /**
-     * @param string $json the contents of mazes/mazes.json
-     * @throws EBadMazeFile and then nothing has been written
-     */
-    public function run(string $json): RebuildResult
+    public function run(): RebuildResult
     {
-        $import = $this->importer->import($json);
-
         // Taken before today() below, which may stamp a maze. That only
         // rotates the ring, so every maze's neighbours are the same after it.
         $mazes = $this->queue->inRingOrder();
@@ -39,6 +35,6 @@ final readonly class Rebuild
         $today = $this->queue->today();
         $top_path = $today !== null && $this->site->writeTop($today) ? $today->path() : null;
 
-        return new RebuildResult($import, count($mazes), $removed, $top_path);
+        return new RebuildResult(count($mazes), $removed, $top_path);
     }
 }

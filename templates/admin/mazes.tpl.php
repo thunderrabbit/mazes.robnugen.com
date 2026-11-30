@@ -1,23 +1,17 @@
 <?php
 /**
  * The admin's maze page: how many mazes there are, which is today's, and the
- * button that rebuilds them from mazes/mazes.json.
+ * button that writes every maze's page again from the table.
  *
- * Reads: $maze_count, $featured_today (?\Maze\Maze), $result (?\Maze\RebuildResult,
- * the press just made) and $refused (why that press did nothing, or '').
+ * Reads: $maze_count, $featured_today (?\Maze\Maze) and $result
+ * (?\Maze\RebuildResult, the press just made).
  */
 ?>
 <div class="PagePanel">
     <h2>Mazes</h2>
     <p><a href="/admin/">&larr; Admin</a></p>
-    <?php if ($refused !== ''): ?>
-        <p><strong>Nothing was changed.</strong> <?= htmlspecialchars($refused) ?></p>
-    <?php endif; ?>
     <?php if ($result !== null): ?>
         <p><strong>Rebuilt.</strong>
-            <?= (int) $result->import->added ?> added,
-            <?= (int) $result->import->updated ?> updated,
-            <?= (int) $result->import->removed ?> removed;
             <?= (int) $result->pages_written ?> pages written,
             <?= count($result->pages_removed) ?> pages removed.
             <?php if ($result->top_path === null): ?>
@@ -34,6 +28,6 @@
         <?= $csrf->field() ?>
         <button type="submit">Rebuild mazes</button>
     </form>
-    <p><small>Reads <code>mazes/mazes.json</code>, makes the table match it, writes every maze's page and
+    <p><small>Writes every maze's page from the table, removes the pages of mazes that are gone and
         refreshes the top page. It never changes when a maze was last featured.</small></p>
 </div>

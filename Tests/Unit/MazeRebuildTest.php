@@ -5,8 +5,6 @@ declare(strict_types=1);
 namespace Tests\Unit;
 
 use Codeception\Test\Unit;
-use Maze\EBadMazeFile;
-use Maze\Importer;
 use Maze\PageRenderer;
 use Maze\Queue;
 use Maze\Rebuild;
@@ -37,36 +35,29 @@ class MazeRebuildTest extends Unit
     }
 
     /**
-     * @param list<string> $slugs a, b and c are from 2011, 2012 and 2015
+     * Puts mazes in the table. a, b and c are from 2011, 2012 and 2015.
+     *
+     * @param list<string> $slugs
      */
-    private static function file(array $slugs = ['c', 'a', 'b'], string $words = 'words'): string
+    private function fill(array $slugs = ['c', 'a', 'b']): void
     {
         $years = ['a' => 2011, 'b' => 2012, 'c' => 2015];
-        $mazes = [];
         foreach ($slugs as $slug) {
             $created = $years[$slug] . '-03-29 09:12:15';
-            $mazes[] = [
-                'year' => $years[$slug],
-                'slug' => $slug,
-                'title' => "Maze $slug",
-                'created' => $created,
-                'last_featured' => $created,
-                'body_html' => "<p>$words of $slug</p>\n",
-            ];
+            $body = "<p>words of $slug</p>\n";
+            MazeTables::add($this->pdo, $years[$slug], $slug, $created, $created, "Maze $slug", $body);
         }
-        return json_encode($mazes, JSON_THROW_ON_ERROR);
     }
 
-    private function rebuild(string $json, string $now = '2026-12-01 00:10:00'): RebuildResult
+    private function rebuild(string $now = '2026-12-01 00:10:00'): RebuildResult
     {
         $config = TestSettings::at(dirname(__DIR__, 2));
         $rebuild = new Rebuild(
-            new Importer($this->pdo),
             new Queue($this->pdo, new \DateTimeImmutable($now, new \DateTimeZone('UTC'))),
             new PageRenderer($config, new \Security\CSRFProtectaroo(new \Mlaphp\Request())),
             new StaticSite($this->wwwroot),
         );
-        return $rebuild->run($json);
+        return $rebuild->run();
     }
 
     private function page(string $path): string
@@ -78,9 +69,10 @@ class MazeRebuildTest extends Unit
 
     public function testWritesEveryMazeAndTheTopPage(): void
     {
-        $result = $this->rebuild(self::file());
+        $this->fill();
 
-        $this->assertSame(3, $result->import->added);
+        $result = $this->rebuild();
+
         $this->assertSame(3, $result->pages_written);
         $this->assertSame([], $result->pages_removed);
         $this->assertSame('/2011/a/', $result->top_path);
@@ -93,7 +85,8 @@ class MazeRebuildTest extends Unit
 
     public function testEachPageLinksItsRingNeighbours(): void
     {
-        $this->rebuild(self::file());
+        $this->fill();
+        $this->rebuild();
 
         $links = [
             '/2011/a/' => ['/2015/c/', '/2012/b/'],
@@ -109,21 +102,22 @@ class MazeRebuildTest extends Unit
 
     public function testSecondRunSameDayKeepsTheTopMaze(): void
     {
-        $this->rebuild(self::file(), '2026-12-01 00:10:00');
+        $this->fill();
+        $this->rebuild('2026-12-01 00:10:00');
         $pages = TempFolder::tree($this->wwwroot);
 
-        $result = $this->rebuild(self::file(), '2026-12-01 15:00:00');
+        $result = $this->rebuild('2026-12-01 15:00:00');
 
         $this->assertSame('/2011/a/', $result->top_path);
-        $this->assertSame([0, 0, 0], [$result->import->added, $result->import->updated, $result->import->removed]);
         $this->assertSame($pages, TempFolder::tree($this->wwwroot));
     }
 
     public function testNextDaysRunMovesTheTopPageOn(): void
     {
-        $this->rebuild(self::file(), '2026-12-01 00:10:00');
+        $this->fill();
+        $this->rebuild('2026-12-01 00:10:00');
 
-        $result = $this->rebuild(self::file(), '2026-12-02 00:10:00');
+        $result = $this->rebuild('2026-12-02 00:10:00');
 
         $this->assertSame('/2012/b/', $result->top_path);
         $this->assertSame($this->page('/2012/b/'), $this->page('/'));
@@ -131,24 +125,27 @@ class MazeRebuildTest extends Unit
         $this->assertStringContainsString('<a href="/2011/a/" rel="prev">', $this->page('/'));
     }
 
-    public function testChangedWordsReachThePageAndTheTopPage(): void
+    public function testWordsChangedInTheTableReachThePageAndTheTopPage(): void
     {
-        $this->rebuild(self::file());
+        $this->fill();
+        $this->rebuild();
+        $this->pdo->exec("UPDATE mazes SET body_html = REPLACE(body_html, 'words', 'new words')");
 
-        $result = $this->rebuild(self::file(words: 'new words'), '2026-12-01 09:00:00');
+        $result = $this->rebuild('2026-12-01 09:00:00');
 
-        $this->assertSame(3, $result->import->updated);
+        $this->assertSame(3, $result->pages_written);
         $this->assertStringContainsString('<p>new words of a</p>', $this->page('/'));
         $this->assertStringContainsString('<p>new words of c</p>', $this->page('/2015/c/'));
     }
 
-    public function testRemovedMazeLosesItsPage(): void
+    public function testMazeRemovedFromTheTableLosesItsPage(): void
     {
-        $this->rebuild(self::file());
+        $this->fill();
+        $this->rebuild();
+        $this->pdo->exec("DELETE FROM mazes WHERE slug = 'b'");
 
-        $result = $this->rebuild(self::file(['a', 'c']), '2026-12-01 09:00:00');
+        $result = $this->rebuild('2026-12-01 09:00:00');
 
-        $this->assertSame(1, $result->import->removed);
         $this->assertSame(2, $result->pages_written);
         $this->assertSame(['2012/b/index.html'], $result->pages_removed);
         $this->assertSame(['2011', '2015', 'index.html'], TempFolder::names($this->wwwroot));
@@ -159,35 +156,18 @@ class MazeRebuildTest extends Unit
     {
         file_put_contents("$this->wwwroot/index.html", 'the old top page');
 
-        $result = $this->rebuild('[]');
+        $result = $this->rebuild();
 
         $this->assertSame(0, $result->pages_written);
         $this->assertNull($result->top_path);
         $this->assertSame('the old top page', file_get_contents("$this->wwwroot/index.html"));
     }
 
-    public function testBadFileWritesNothing(): void
-    {
-        $this->rebuild(self::file());
-        $pages = TempFolder::tree($this->wwwroot);
-        $rows = MazeTables::rows($this->pdo);
-
-        try {
-            $this->rebuild('[{"year": 2011, "slug": "../evil"}]', '2026-12-05 00:00:00');
-            $this->fail('The rebuild ran.');
-        } catch (EBadMazeFile) {
-        }
-
-        $this->assertSame($pages, TempFolder::tree($this->wwwroot));
-        $this->assertSame($rows, MazeTables::rows($this->pdo));
-    }
-
     public function testTheRealMazesAllGetAPage(): void
     {
-        $json = file_get_contents(dirname(__DIR__, 2) . '/mazes/mazes.json');
-        $this->assertIsString($json);
+        $this->assertSame(152, MazeSeed::load($this->pdo));
 
-        $result = $this->rebuild($json);
+        $result = $this->rebuild();
 
         $this->assertSame(152, $result->pages_written);
         $this->assertSame('/2011/hello-world/', $result->top_path);

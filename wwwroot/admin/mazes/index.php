@@ -24,26 +24,15 @@ if (!$is_logged_in->isLoggedIn() || !$is_logged_in->isAdmin()) {
 $queue = new \Maze\Queue($mla_database, new \DateTimeImmutable('now', new \DateTimeZone('UTC')));
 
 $result = null;
-$refused = '';
 
 // prepend.php has already rejected any POST without the CSRF token.
 if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
-    $json = @file_get_contents($config->app_path . '/mazes/mazes.json');
-    if ($json === false) {
-        $refused = 'mazes/mazes.json is missing or cannot be read.';
-    } else {
-        $rebuild = new \Maze\Rebuild(
-            new \Maze\Importer($mla_database),
-            $queue,
-            new \Maze\PageRenderer($config, $csrfProtect),
-            new \Maze\StaticSite($config->app_path . '/wwwroot'),
-        );
-        try {
-            $result = $rebuild->run($json);
-        } catch (\Maze\EBadMazeFile $e) {
-            $refused = $e->getMessage();
-        }
-    }
+    $rebuild = new \Maze\Rebuild(
+        $queue,
+        new \Maze\PageRenderer($config, $csrfProtect),
+        new \Maze\StaticSite($config->app_path . '/wwwroot'),
+    );
+    $result = $rebuild->run();
 }
 
 $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
@@ -52,7 +41,6 @@ $page->setTemplate('admin/mazes.tpl.php');
 $page->set('maze_count', count($queue->inRingOrder()));
 $page->set('featured_today', $queue->featuredToday());
 $page->set('result', $result);
-$page->set('refused', $refused);
 $inner = $page->grabTheGoods();
 
 $layout = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
