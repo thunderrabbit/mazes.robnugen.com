@@ -38,7 +38,7 @@ class MazeDailyJobTest extends Unit
     private function runAt(string $when): string
     {
         $queue = new Queue($this->pdo, new \DateTimeImmutable($when, new \DateTimeZone('UTC')));
-        return (new DailyJob($queue, new StaticSite($this->wwwroot)))->run();
+        return new DailyJob($queue, new StaticSite($this->wwwroot))->run();
     }
 
     private function top(): string

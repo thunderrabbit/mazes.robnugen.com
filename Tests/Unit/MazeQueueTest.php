@@ -169,7 +169,7 @@ class MazeQueueTest extends Unit
         $this->assertSame('a', $this->todayAt('2026-11-30 23:00:00'));
 
         $adelaide = new \DateTimeImmutable('2026-12-01 09:00:00', new \DateTimeZone('+10:30'));
-        $maze = (new Queue($this->pdo, $adelaide))->today();
+        $maze = new Queue($this->pdo, $adelaide)->today();
 
         $this->assertNotNull($maze);
         $this->assertSame('a', $maze->slug);
@@ -180,7 +180,7 @@ class MazeQueueTest extends Unit
     {
         $adelaide = new \DateTimeImmutable('2026-12-01 09:00:00', new \DateTimeZone('+10:30'));
 
-        (new Queue($this->pdo, $adelaide))->today();
+        new Queue($this->pdo, $adelaide)->today();
 
         $this->assertSame('2026-11-30 22:30:00', $this->stampOf('a'));
     }

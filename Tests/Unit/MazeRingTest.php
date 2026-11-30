@@ -55,6 +55,6 @@ class MazeRingTest extends Unit
     public function testEmptyRingKnowsNoMaze(): void
     {
         $this->expectException(\OutOfBoundsException::class);
-        (new Ring([]))->prev(self::maze(1));
+        new Ring([])->prev(self::maze(1));
     }
 }
