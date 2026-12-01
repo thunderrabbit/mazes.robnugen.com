@@ -11,7 +11,6 @@ include_once $matches[1] . '/prepend.php';
  *
  * @var \Config\Settings $config
  * @var \PDO $mla_database
- * @var \Database\DBExistaroo $dbExistaroo
  * @var \Auth\IsLoggedIn $is_logged_in
  * @var \Security\CSRFProtectaroo $csrfProtect
  * @var int $admin_count
@@ -22,41 +21,34 @@ if (!$is_logged_in->isLoggedIn() || !$is_logged_in->isAdmin()) {
     exit;
 }
 
-// The migration that makes the `mazes` table. Until it is applied there is nothing to rebuild.
-$table_missing = in_array('03_mazes/create_mazes.sql', $dbExistaroo->getPendingMigrations(), true);
 $queue = new \Maze\Queue($mla_database, new \DateTimeImmutable('now', new \DateTimeZone('UTC')));
 
 $result = null;
-$refused = '';
 
 // prepend.php has already rejected any POST without the CSRF token.
-if (!$table_missing && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
-    $json = @file_get_contents($config->app_path . '/mazes/mazes.json');
-    if ($json === false) {
-        $refused = 'mazes/mazes.json is missing or cannot be read.';
-    } else {
-        $rebuild = new \Maze\Rebuild(
-            new \Maze\Importer($mla_database),
-            $queue,
-            new \Maze\PageRenderer($config, $csrfProtect),
-            new \Maze\StaticSite($config->app_path . '/wwwroot'),
-        );
-        try {
-            $result = $rebuild->run($json);
-        } catch (\Maze\EBadMazeFile $e) {
-            $refused = $e->getMessage();
-        }
-    }
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+    $rebuild = new \Maze\Rebuild(
+        $queue,
+        new \Maze\PageRenderer($config, $csrfProtect),
+        new \Maze\StaticSite($config->app_path . '/wwwroot'),
+    );
+    $result = $rebuild->run();
 }
 
 $page = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
 $page->setTemplate('admin/mazes.tpl.php');
-$page->set('table_missing', $table_missing);
 // Looking at this page features nothing: featuredToday() only reads.
-$page->set('maze_count', $table_missing ? 0 : count($queue->inRingOrder()));
-$page->set('featured_today', $table_missing ? null : $queue->featuredToday());
+$store = new \Maze\Store($mla_database);
+$page->set('mazes', $store->newestFirst());
+$page->set('featured_today', $queue->featuredToday());
 $page->set('result', $result);
-$page->set('refused', $refused);
+// The new-maze form sends its admin back here with the id of what it saved.
+$added_id = $_GET['added'] ?? null;
+$page->set(
+    'added',
+    is_string($added_id) && ctype_digit($added_id) && strlen($added_id) <= 9 ? $store->find((int) $added_id) : null,
+);
+$page->set('pages_failed', ($_GET['pages'] ?? null) === 'failed');
 $inner = $page->grabTheGoods();
 
 $layout = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);

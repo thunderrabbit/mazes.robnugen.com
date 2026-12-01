@@ -7,6 +7,14 @@ where the images and posts are.
 Lines marked **(call)** are drMazey's choices, not things Rob said.
 Rob can overturn any of them.
 
+**Changed on 30 Nov 2026** (`2026-11-30-new-maze-form-design.md`): the
+`mazes` table is now the only copy of the mazes. `mazes/mazes.json`, the
+importer, `scripts/clean_posts.py` and the Docker try-out are gone. The 152
+mazes are a migration in `db_schemas/01_mazes/`, applied without an admin,
+and "Rebuild mazes" only writes the pages again from the table. Where this
+document says the file is the truth, or describes the try-out, it is
+describing what was built first.
+
 ## Why
 
 A Maze A Week was a WordPress blog: 153 posts from 2011 to 2015, almost
@@ -308,6 +316,10 @@ Nothing blocks the build. The cutover details above wait for that day.
   mazes, checked for naughtiness by an AI and then a person.
 
 ## Where it stands (29 Nov 2026, 22:07 ACDT)
+
+Later than this section: the site was deployed, and on 30 Nov 2026 the
+mazes file and the try-out were removed. See the note at the top and
+"Where it stands" in `2026-11-30-new-maze-form-design.md`.
 
 Built, on branch `add-mazes` (cut from `maze-site`, opened by "BEGIN adding
 mazes"). Not deployed. Every task of the plan up to the local try-out is

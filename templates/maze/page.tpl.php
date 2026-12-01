@@ -7,8 +7,9 @@
  *   $created_day   "2011-03-29", for the datetime attribute
  *   $created_text  "29 March 2011"
  *
- * $maze->body_html is HTML already (scripts/clean_posts.py made it from the
- * post and allows only a short list of tags), so it is not escaped here.
+ * $maze->body_html is HTML already, so it is not escaped here: the mazes
+ * from WordPress were cleaned down to a short list of tags when they were
+ * seeded, and the admin's new-maze form builds its own (Maze\BodyHtml).
  */
 ?>
   <main>

@@ -76,3 +76,49 @@ a {
     font-size: 0.9em;
     color: var(--muted);
 }
+
+/* The admin's new-maze form (templates/admin/maze_new.tpl.php) and maze list. */
+.MazeForm label {
+    display: block;
+    font-weight: bold;
+}
+
+.MazeForm small {
+    display: block;
+}
+
+.MazeForm input[type="text"],
+.MazeForm textarea {
+    width: 100%;
+    max-width: 40em;
+    box-sizing: border-box;
+}
+
+.MazeProblems {
+    border: 1px solid #b00020;
+    padding: 0 1em;
+    margin: 1em 0;
+}
+
+#maze-images {
+    list-style: none;
+    padding: 0;
+}
+
+#maze-images .maze-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    align-items: center;
+    margin: 0.5em 0;
+}
+
+#maze-images .maze-image label {
+    flex: 1 1 16em;
+}
+
+.MazeList td,
+.MazeList th {
+    text-align: left;
+    padding: 0.15em 1em 0.15em 0;
+}

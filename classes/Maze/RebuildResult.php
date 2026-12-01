@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Maze;
 
 /**
- * What one press of "Rebuild mazes" did.
+ * What one rebuild of the maze pages did.
  */
 final readonly class RebuildResult
 {
@@ -15,7 +15,6 @@ final readonly class RebuildResult
      *        or null if the top page was left as it was
      */
     public function __construct(
-        public ImportResult $import,
         public int $pages_written,
         public array $pages_removed,
         public ?string $top_path,
