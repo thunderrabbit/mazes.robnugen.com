@@ -14,6 +14,7 @@ include_once $matches[1] . '/prepend.php';
  * @var \Auth\IsLoggedIn $is_logged_in
  * @var \Security\CSRFProtectaroo $csrfProtect
  * @var int $admin_count
+ * @var \Mlaphp\Request $mla_request
  */
 
 if (!$is_logged_in->isLoggedIn() || !$is_logged_in->isAdmin()) {
@@ -22,10 +23,10 @@ if (!$is_logged_in->isLoggedIn() || !$is_logged_in->isAdmin()) {
 }
 
 $now = new \DateTimeImmutable('now', new \DateTimeZone('UTC'));
-$is_post = ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST';
+$is_post = ($mla_request->server['REQUEST_METHOD'] ?? '') === 'POST';
 
 // prepend.php has already rejected any POST without the CSRF token.
-$form = $is_post ? \Maze\NewMazeForm::fromPost($_POST) : \Maze\NewMazeForm::blank($now->format('Y-m-d'));
+$form = $is_post ? \Maze\NewMazeForm::fromPost($mla_request->post) : \Maze\NewMazeForm::blank($now->format('Y-m-d'));
 
 if ($is_post && $form->problems === []) {
     $maze_id = new \Maze\Store($mla_database)->add(
