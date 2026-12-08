@@ -14,6 +14,7 @@ include_once $matches[1] . '/prepend.php';
  * @var \Auth\IsLoggedIn $is_logged_in
  * @var \Security\CSRFProtectaroo $csrfProtect
  * @var int $admin_count
+ * @var \Mlaphp\Request $mla_request
  */
 
 if (!$is_logged_in->isLoggedIn() || !$is_logged_in->isAdmin()) {
@@ -26,7 +27,7 @@ $queue = new \Maze\Queue($mla_database, new \DateTimeImmutable('now', new \DateT
 $result = null;
 
 // prepend.php has already rejected any POST without the CSRF token.
-if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
+if (($mla_request->server['REQUEST_METHOD'] ?? '') === 'POST') {
     $rebuild = new \Maze\Rebuild(
         $queue,
         new \Maze\PageRenderer($config, $csrfProtect),
@@ -43,12 +44,12 @@ $page->set('mazes', $store->newestFirst());
 $page->set('featured_today', $queue->featuredToday());
 $page->set('result', $result);
 // The new-maze form sends its admin back here with the id of what it saved.
-$added_id = $_GET['added'] ?? null;
+$added_id = $mla_request->get['added'] ?? null;
 $page->set(
     'added',
     is_string($added_id) && ctype_digit($added_id) && strlen($added_id) <= 9 ? $store->find((int) $added_id) : null,
 );
-$page->set('pages_failed', ($_GET['pages'] ?? null) === 'failed');
+$page->set('pages_failed', ($mla_request->get['pages'] ?? null) === 'failed');
 $inner = $page->grabTheGoods();
 
 $layout = new \View\Template(config: $config, csrf: $csrfProtect, admin_count: $admin_count);
